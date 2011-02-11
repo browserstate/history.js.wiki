@@ -1,12 +1,15 @@
-Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - hashbangs are a ridiculously bad solution.
+Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - hashbangs are not a recommended best-practice - even when it comes to a high ranking in google.
 
-## Why Hashbangs Suck
+## Why Hashbangs Are Less Than Ideal
 
 1. Google is the only search engine which supports it.
-2. JS-Disabled users who access a hashed url won't have the right page
-3. There becomes with two urls for the same content - e.g. `http://twitter.com/balupton` and `http://twitter.com/#!/balupton`
-4. The url's gets polluted if we did not start on the home page - e.g. `http://www.facebook.com/balupton#!/balupton?sk=info`
-5. It is likely that the effort won't be put in to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
+2. Pages that rely solely on hashbangs are not linkable for people with JavaScript disabled
+3. There are two urls for the same content - e.g. `http://twitter.com/balupton` and `http://twitter.com/#!/balupton`
+4. The urls get polluted in some cases when not started on the home page - e.g. `http://www.facebook.com/balupton#!/balupton?sk=info`
+
+## Common Pitfalls that Often Accompany Hashbangs
+
+5. Many popular sites don't put in the effort to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
 6. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
 
 ## Solving the Problems
@@ -81,8 +84,12 @@ And bang you have just solved 5 out of 6 of all our problems. Problem 6 requires
 
 Okay, so that sounds too good to be true. What do we need to be aware of?
 
-- If you choose to support HTML4 browsers by using a hash fallback using History.js the use case of "A HTML4 JS-enabled user shares a url with a JS-disabled user, the url does not work." - the only way to solve this is by just supporting states in HTML5 browsers and not HTML4 browsers - so not using a hash fallback at all.
+- If you choose to support HTML4 browsers by using a hash fallback using History.js the use case of "A HTML4 JS-enabled user shares a url with a JS-disabled user, the url does not work." - the only way to solve this is by just supporting states in HTML5 browsers and not HTML4 browsers - so not using a hash fallback at all. There are some cases when using the fallback is appropriate and others where it's not, make the correct judgement call for your use-case.
 - If you have multiple areas on your website that change (more than just one div called `#content`), or if you want to utilise multiple levels of ajaxable pages (e.g. pages as well as sub-pages) for further optimisation and a better experience then this requires some more server side work. Currently there is only the HTML4 jQuery Ajaxy + Zend Framework solution mentioned earlier. Plugins for HTML5 History.js + every darn CMS and Framework are coming soon.
+
+## TL;DR
+
+Hashbangs are not ideal. The intent behind the google crawlable ajax specification was so ajax'd content could be indexable by search engines. However, with html5 pushState and a little bit of work, you can get better results AND better compatibility, accessibility and maintainability.
 
 ## The End.
 
