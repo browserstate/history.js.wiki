@@ -1,6 +1,6 @@
 Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - it is a ridiculously bad solution.
 
-# Why Hashbangs Suck
+## Why Hashbangs Suck
 
 1. Google is the only search engine which supports it.
 2. JS-Disabled users who access a hashed url won't have the right page
@@ -9,7 +9,7 @@ Everyone seems to use the hashbang (#!) in URLs now... despite [google recommend
 5. It is likely that the effort won't be put in to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
 6. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
 
-# Solving the Problems
+## Solving the Problems
 
 Problems #1 and #5 are solved by coding your website normally (without any server-side ajax support), hooking into the hashchange, and querying the non-hashed version of the new hashed url:
 
@@ -77,14 +77,14 @@ So what would the ultimate solution look like that solves all these problems?
 
 And bang you have just solved 5 out of 6 of all our problems. Problem 6 requires a server side effort - plugins are currently being made for the every darn CMS and Framework.
 
-# Notes
+## Notes
 
 Okay, so that sounds too good to be true. What do we need to be aware of?
 
 - If you choose to support HTML4 browsers by using a hash fallback using History.js the use case of "A HTML4 JS-enabled user shares a url with a JS-disabled user, the url does not work." - the only way to solve this is by just supporting states in HTML5 browsers and not HTML4 browsers - say not using the hash fallback at all.
 - If you have multiple areas on your website that change (more than just one div called `#content`), or if you want to utilise multiple levels of ajaxable pages (e.g. pages as well as sub-pages) for further optimisation and a better experience then this requires some more server side work. Currently there is only the HTML4 jQuery Ajaxy + Zend Framework solution mentioned earlier. Plugins for HTML5 History.js + every darn CMS and Framework are coming soon.
 
-So that's it.
+## The End.
 
 Feel free to get in touch with me.
 
