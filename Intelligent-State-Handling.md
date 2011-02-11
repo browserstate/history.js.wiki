@@ -61,7 +61,7 @@ In fact, [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported 
 
 Though, this still suffers from the other problems. This is where the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) comes to the rescue, as without that it is not possible to solving those problems. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, without changing the page! Yay.
 
-That's great, though each HTML5 Browser (Safari, Chrome and Firefox 4) all support it differently, so if you just use the native API available to you, you're going to come across a series of bugs. [History.js](https://github.com/balupton/history.js) has been made to provide a cross-compatible solution for the HTML5 browsers, as well as supporting HTML4 browsers by a hash (#) fallback (optional as of v1.5). We do not use a hashbang (#!) fallback as it would be useless as our website is already indexable by search engines.
+That's great, though each HTML5 Browser (Safari, Chrome and Firefox 4) all support it differently, so if you just use the native API available then you're going to come across a whole series of bugs. [History.js](https://github.com/balupton/history.js) has been made to provide a cross-compatible solution for the HTML5 browsers, as well as supporting HTML4 browsers by a hash (#) fallback (optional as of v1.5). We do not use a hashbang (#!) fallback as it would be useless as our website is already indexable by search engines.
 
 So what would the ultimate solution look like that solves all these problems?
 
