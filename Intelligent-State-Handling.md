@@ -85,14 +85,18 @@ So that's it.
 
 Feel free to get in touch with me.
 
-**By Benjamin Lupton**
+### Benjamin Lupton
 
 - Website: [http://balupton.com](http://balupton.com)
 - Email: contact@balupton.com
 - Skype: balupton
 - Twitter: [balupton](http://twitter.com)
 
-**Licensing**
+### Like it. Share it.
+
+Intelligent State Handling: Solutions for horrific hash/hashbang fallbacks and HTML5 History API (pushState) problems http://j.mp/etU7q6
+
+### Licensing
 
 Copyright 2011 [Benjamin Arthur Lupton](http://balupton.com)
 Licensed under the [Attribution-ShareAlike 3.0 Australia (CC BY-SA 3.0)](http://creativecommons.org/licenses/by-sa/3.0/au/deed.en)
