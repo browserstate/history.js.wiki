@@ -1,6 +1,3 @@
-If you do decide to use a HTML4 browser, you will be susceptible to the use case of a non-js user being shared a link by a HTML4 js user - which the link wouldn't work (as it contains a hash). 
-
-
 Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - it is a ridiculously bad solution:
 
 1. Google is the only search engine which supports it.
