@@ -1,4 +1,6 @@
-Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - it is a ridiculously bad solution:
+Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - it is a ridiculously bad solution.
+
+# Why Hashbangs Suck
 
 1. Google is the only search engine which supports it.
 2. JS-Disabled users who access a hashed url won't have the right page
@@ -6,6 +8,8 @@ Everyone seems to use the hashbang (#!) in URLs now... despite [google recommend
 4. The url's gets polluted if we did not start on the home page - e.g. `http://www.facebook.com/balupton#!/balupton?sk=info`
 5. It is likely that the effort won't be put in to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
 6. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
+
+# Solving the Problems
 
 Problems #1 and #5 are solved by coding your website normally (without any server-side ajax support), hooking into the hashchange, and querying the non-hashed version of the new hashed url:
 
@@ -55,7 +59,7 @@ The solution above is a great improvement, though it still suffers from the othe
 
 In fact, [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported these solutions for problems #1, #5 and #6 out of the box since July 2008. There is also a [Zend Framework Action Helper](https://github.com/balupton/balphp/blob/master/lib/Bal/Controller/Action/Helper/Ajaxy.php) to make solving problem #6 easier.
 
-Though, this still suffers from the other problems. That is where the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) comes to the rescue, as without that it is not possible to solving those problems. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, without changing the page! Yay.
+Though, this still suffers from the other problems. This is where the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) comes to the rescue, as without that it is not possible to solving those problems. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, without changing the page! Yay.
 
 That's great, though each HTML5 Browser (Safari, Chrome and Firefox 4) all support it differently, so if you just use the native API available to you, you're going to come across a series of bugs. [History.js](https://github.com/balupton/history.js) has been made to provide a cross-compatible solution for the HTML5 browsers, as well as supporting HTML4 browsers by a hash (#) fallback (optional as of v1.5). We do not use a hashbang (#!) fallback as it would be useless as our website is already indexable by search engines.
 
@@ -71,7 +75,9 @@ So what would the ultimate solution look like that solves all these problems?
 		}
 	}
 
-And bang you have just solved 5/6 of all our problems. Problem 6 requires a server side effort - plugins are currently being made for the every darn CMS and Framework.
+And bang you have just solved 5 out of 6 of all our problems. Problem 6 requires a server side effort - plugins are currently being made for the every darn CMS and Framework.
+
+# Notes
 
 Okay, so that sounds too good to be true. What do we need to be aware of?
 
