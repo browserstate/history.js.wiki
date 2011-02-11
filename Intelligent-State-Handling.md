@@ -1,4 +1,4 @@
-Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - it is a ridiculously bad solution.
+Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - hashbangs are a ridiculously bad solution.
 
 ## Why Hashbangs Suck
 
@@ -93,7 +93,7 @@ Feel free to get in touch with me.
 - Website: [http://balupton.com](http://balupton.com)
 - Email: contact@balupton.com
 - Skype: balupton
-- Twitter: [balupton](http://twitter.com)
+- Twitter: [balupton](http://twitter.com/balupton)
 
 ### Like it. Share it.
 
