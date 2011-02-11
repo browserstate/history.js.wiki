@@ -1,5 +1,3 @@
-
-
 If you do decide to use a HTML4 browser, you will be susceptible to the use case of a non-js user being shared a link by a HTML4 js user - which the link wouldn't work (as it contains a hash). 
 
 
@@ -7,9 +5,9 @@ Everyone seems to use the hashbang (#!) in URLs now... despite [google recommend
 
 1. Google is the only search engine which supports it.
 2. JS-Disabled users who access a hashed url won't have the right page
-3. There becomes with two urls for the same content - e.g. http://twitter.com/balupton and http://twitter.com/#!/balupton
-4. The url's gets polluted if we did not start on the home page - e.g. http://www.facebook.com/balupton#!/balupton?sk=info
-5. It is likely that the effort won't be put in to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use http://twitter.com/#!/balupton instead of http://twitter.com/balupton
+3. There becomes with two urls for the same content - e.g. `http://twitter.com/balupton` and `http://twitter.com/#!/balupton`
+4. The url's gets polluted if we did not start on the home page - e.g. `http://www.facebook.com/balupton#!/balupton?sk=info`
+5. It is likely that the effort won't be put in to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
 6. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
 
 Problems #1 and #5 are solved by coding your website normally (without any server-side ajax support), hooking into the hashchange, and querying the non-hashed version of the new hashed url:
@@ -89,7 +87,7 @@ Feel free to get in touch with me.
 
 **By Benjamin Lupton**
 
-- Website: http://balupton.com
+- Website: [http://balupton.com](http://balupton.com)
 - Email: contact@balupton.com
 - Skype: balupton
 - Twitter: [balupton](http://twitter.com)
