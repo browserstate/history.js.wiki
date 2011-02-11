@@ -10,6 +10,7 @@ Everyone seems to use the hashbang (#!) in URLs now... despite [google recommend
 ## Common Pitfalls that Often Accompany Hashbangs
 
 A. Many popular sites don't put in the effort to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
+
 B. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
 
 ## Solving the Problems
