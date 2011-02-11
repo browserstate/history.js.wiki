@@ -9,12 +9,12 @@ Everyone seems to use the hashbang (#!) in URLs now... despite [google recommend
 
 ## Common Pitfalls that Often Accompany Hashbangs
 
-5. Many popular sites don't put in the effort to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
-6. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
+A. Many popular sites don't put in the effort to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
+B. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
 
 ## Solving the Problems
 
-Problems #1 and #5 are solved by coding your website normally (without any server-side ajax support), hooking into the hashchange, and querying the non-hashed version of the new hashed url:
+Problems #1 and A are solved by coding your website normally (without any server-side ajax support), hooking into the hashchange, and querying the non-hashed version of the new hashed url:
 
 	var $content = $('#content');
 	// hook into http://mysite.com/#/page
@@ -27,7 +27,7 @@ Problems #1 and #5 are solved by coding your website normally (without any serve
 		}
 	}
 
-The solution above is a great improvement, though it still suffers from the other problems. The problem of #6 would be the next logical step, as the current solution causes a lot of overhead (we just need the updated content, not the entire page), so let's solve that now with the following server-side code:
+The solution above is a great improvement, though it still suffers from the other problems. The problem of B would be the next logical step, as the current solution causes a lot of overhead (we just need the updated content, not the entire page), so let's solve that now with the following server-side code:
 
 	<?php
 		// Our Page Action
@@ -60,7 +60,7 @@ The solution above is a great improvement, though it still suffers from the othe
 			// Done
 		}
 
-In fact, [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported these solutions for problems #1, #5 and #6 out of the box since July 2008. There is also a [Zend Framework Action Helper](https://github.com/balupton/balphp/blob/master/lib/Bal/Controller/Action/Helper/Ajaxy.php) to make solving problem #6 easier.
+In fact, [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported these solutions for problems #1, A and B out of the box since July 2008. There is also a [Zend Framework Action Helper](https://github.com/balupton/balphp/blob/master/lib/Bal/Controller/Action/Helper/Ajaxy.php) to make solving problem #6 easier.
 
 Though, this still suffers from the other problems. This is where the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) comes to the rescue, as without that it is not possible to solving those problems. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, without changing the page! Yay.
 
