@@ -1,0 +1,1 @@
+Welcome to the History.js wiki!
