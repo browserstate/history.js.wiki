@@ -1,34 +1,88 @@
-Everyone seems to use the hashbang (#!) in URLs now... despite [google recommending it](http://getsatisfaction.com/balupton/topics/support_googles_recommendation_for_ajax_deeplinking) - hashbangs are not a recommended best-practice - even when it comes to a high ranking in google.
+Hashbangs (#!) and hashes (#) are not ideal; with a little bit of educated simplicity you'll be able to achieve better results; in terms of a better experience for your users as well as better compatibility, accessibility and maintainability. This article will talk about the problems and their solution.
 
-## Why Hashbangs Are Less Than Ideal
 
-1. Google is the only search engine which supports it.
-2. Pages that rely solely on hashbangs are not linkable for people with JavaScript disabled
-3. There are two urls for the same content - e.g. `http://twitter.com/balupton` and `http://twitter.com/#!/balupton`
-4. The urls get polluted in some cases when not started on the home page - e.g. `http://www.facebook.com/balupton#!/balupton?sk=info`
+## The Problems
 
-## Common Pitfalls that Often Accompany Hashbangs
+### Issues Coupled with the Hashbang
 
-A. Many popular sites don't put in the effort to make the site accessible to non-javascript users and other search engines - e.g. forcing people to use `http://twitter.com/#!/balupton` instead of `http://twitter.com/balupton`
+1. Your website will require tedious routing, mapping and escaping on your applications side which break the traditional web architecture <sup>[1](http://code.google.com/web/ajaxcrawling/docs/getting-started.html), [2](http://code.google.com/web/ajaxcrawling/docs/html-snapshot.html)</sup>:
+	1. Have the traditional url that we are use to `http://mywebsite.com/page1` redirect to `http://mywebsite.com/#!page1`
+	2. Code an `onhashchange` event which hooks into `http://mywebsite.com/#!page1` and send a ajax request off to some custom server-side code made to handle that ajax
+	3. Ensure that `http://mywebsite.com?_escaped_fragment_=page1` is exactly the same of what we would have traditionally expected to be at `http://mywebsite.com/page1` and have it accessible via search Engines
+2. Your website will no longer work for js-disabled users and is no longer crawlable by search engines other than Google (a sitemap will have to be provided to them).
 
-B. It is likely that custom controller actions will be coded to handle the ajax requests specifically - rather than AJAXing the original urls and returning just the appropriate content (the template and any data, not the full page).
 
-## Solving the Problems
+### Issues Coupled with Hashes
 
-Problems #1 and A are solved by coding your website normally (without any server-side ajax support), hooking into the hashchange, and querying the non-hashed version of the new hashed url:
+These issues are unavoidable if hashes are used.
 
-	var $content = $('#content');
-	// hook into http://mysite.com/#/page
+1. There is now two urls for the same content
+	- `http://twitter.com/balupton` and `http://twitter.com/#!/balupton`
+	- `http://mywebsite.com/page1` and `http://mywebsite.com/#/page1`
+2. URLs get polluted if we did not start on the home page
+	- `http://www.facebook.com/balupton#!/balupton?sk=info`
+	- `http://mywebsite.com/page1#/page2`
+3. If a user shares a hashed url with a js-disabled user - the user will not get the right page.
+
+
+### Issues Coupled with Over-Engineering
+
+These issues are generally coupled with the use of hashes despite them just being a result of over-engineering and can be simply avoided.
+
+1. Using the hashbang and inheriting its problems.
+2. Having no support for the traditional url at all, users are forced to use the hashed url; disabling the site for non-js users and search engines.
+	- `http://twitter.com/balupton` forces a redirect to `http://twitter.com/#!/balupton`
+3. Coding custom and separate AJAX controller actions the client and server side breaking DRY and graceful best practices
+
+
+## The Solution
+
+### Why The HashBang is Unnecessary
+
+There is absolutely no need for the hashbang; it is credited to over-engineering on google's behalf. The following snippet of code is all that your traditional website needs to use hashes and provide rich ajax experiences, support search engines, js-disabled users and even google analytics:
+
+	// Prepare our Variables
+	var
+		$content = $('#content'),
+		rootUrl = document.location.protocol+'//'+(document.location.hostname||document.location.host);
+	
+	// Ajaxify our Internal Links
+	$('a[href^=/],a[href^='+rootUrl+']').bind('click',function(event){
+		var relativeUrl = $(this).attr('href').replace(rootUrl,'');
+		document.location.hash = relativeUrl;
+		event.preventDefault();
+		return false;
+	});
+	
+	// Hook into Hash Changes: e.g. http://mywebsite.com/#/page1
 	$(window).bind('hashchange',function(){
-		// ajax request http://mysite.com/page
-		var url = document.location.protocol+'//'+(document.location.hostname||document.location.host)+'/'+document.location.hash;
+		var
+			relativeUrl = '/'+document.location.hash.replace(/^\//,''),
+			fullUrl = rootUrl+relativeUrl;
+		
+		// Ajax Request the Traditional Page: e.g. http://mywebsite.com/page1
 		$.get(url,function(data){
-			// find content in the page's html, and apply it to our current page's content
+			// Find the content in the page's html, and apply it to our current page's content
 			$content.html($(data).find('#content'));
+			
+			// Inform Google Analytics of the change
+			if ( typeof pageTracker !== 'undefined' ) {
+				pageTracker._trackPageview(relativeUrl);
+			}
 		}
 	}
 
-The solution above is a great improvement, though it still suffers from the other problems. The problem of B would be the next logical step, as the current solution causes a lot of overhead (we just need the updated content, not the entire page), so let's solve that now with the following server-side code:
+What does this code do?
+
+1. When `http://mywebsite.com/page1` is accessed it works just as it would traditionally - so search engines and js-disabled users are naturally supported. This is without any tedious server-side routing, mapping or escaping. You've coded your website just as you would normally.
+2. When `http://mywebsite.com/#/page1` is accessed it will perform an ajax request to our traditional url `http://mywebsite.com/page1` fetch the HTML of that page, and load in the page's content into our existing page.
+
+So already we have a crawlable ajax solution accessible by search engines and js-disabled users without any server-side code. Take that google!
+
+
+### AJAX Response Optimisation
+
+So the above is great, but it still fetches the entire HTML of each page it does a AJAX request for - when really we just need the content of the page we want (the template without the layout). Let's utilise the following server side code in our page action:
 
 	<?php
 		// Our Page Action
@@ -37,16 +91,16 @@ The solution above is a great improvement, though it still suffers from the othe
 			// ...
 			
 			// Handle our view
-			return $this->render('page.html');
+			return $this->awesomeRender('page.html');
 		}
 		
 		// Render Helper
-		public function render ( $template ) {
+		public function awesomeRender ( $template ) {
 			// Get the full template path
 			$template_path = ...
 			
 			// Render the template
-			$template_html = file_get_contents($template_path);
+			$template_html = $this->view->render($template_path);
 			
 			// Check for the XHR header
 			if ( IS_XHR ) {
@@ -61,40 +115,67 @@ The solution above is a great improvement, though it still suffers from the othe
 			// Done
 		}
 
-In fact, [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported these solutions for problems #1, A and B out of the box since July 2008. There is also a [Zend Framework Action Helper](https://github.com/balupton/balphp/blob/master/lib/Bal/Controller/Action/Helper/Ajaxy.php) to make solving problem #6 easier.
+What we do here is if `http://mywebsite.com/page1` is requested normally treat it just as normal rendering it with the layout, if it is requested via AJAX then return just the rendered template in a JSON response. This can easily be extended so we can send JSON data variables along with the rendered content. In fact [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported these solutions out of the box since July 2008, as well as having a [Zend Framework Action Helper](https://github.com/balupton/balphp/blob/master/lib/Bal/Controller/Action/Helper/Ajaxy.php) to make these server-side optimisations easier and more powerful (supporting sub-pages/sub-templates, data attaching, caching, etc).
 
-Though, this still suffers from the other problems. This is where the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) comes to the rescue, as without that it is not possible to solving those problems. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, without changing the page! Yay.
+So right now we have a crawlable ajax solution which is also incredibly optimised. Though it still suffers from the problems coupled with hashes - which are unavoidable as long we still use hashes.
 
-That's great, though each HTML5 Browser (Safari, Chrome and Firefox 4) all support it differently, so if you just use the native API available then you're going to come across a whole series of bugs. [History.js](https://github.com/balupton/history.js) has been made to provide a cross-compatible solution for the HTML5 browsers, as well as supporting HTML4 browsers by a hash (#) fallback (optional as of v1.5). We do not use a hashbang (#!) fallback as it would be useless as our website is already indexable by search engines.
 
-So what would the ultimate solution look like that solves all these problems?
+### The HTML5 History API - Our Saviour
 
-	var $content = $('#content');
-	// hook into http://mysite.com/#/page
+Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) which is literally our saviour - it solves the issues coupled with hashes for all. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, all without changing the page! Yay! So let's look at what our updated code example will look like:
+
+	// Prepare our Variables
+	var
+		$content = $('#content'),
+		rootUrl = document.location.protocol+'//'+(document.location.hostname||document.location.host);
+	
+	// Ajaxify our Internal Links
+	$('a[href^=/],a[href^='+rootUrl+']').bind('click',function(event){
+		var $this = $(this), url = $this.attr('href'), title = $this.attr('title')||null;
+		window.History.pushState(null,title,url);
+		event.preventDefault();
+		return false;
+	});
+	
+	// Hook into State Changes
 	$(window).bind('statechange',function(){
-		// ajax request http://mysite.com/page
-		$.get(History.getState().url,function(data){
-			// find content in the page's html, and apply it to our current page's content
+		var
+			State = window.History.getState(),
+			url = State.url;
+		
+		// Ajax Request the Traditional Page
+		$.get(url,function(data){
+			// Find the content in the page's html, and apply it to our current page's content
 			$content.html($(data).find('#content'));
+			
+			// Inform Google Analytics of the change
+			if ( typeof pageTracker !== 'undefined' ) {
+				pageTracker._trackPageview(relativeUrl);
+			}
 		}
 	}
 
-And bang you have just solved 5 out of 6 of all our problems. Problem 6 requires a server side effort - plugins are currently being made for the every darn CMS and Framework.
+Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though a optimist could come along and create a project called [History.js](https://github.com/balupton/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
 
-## Notes
 
-Okay, so that sounds too good to be true. What do we need to be aware of?
+### Supporting HTML4 Browsers - The Ultimate Decision
 
-- If you choose to support HTML4 browsers by using a hash fallback using History.js the use case of "A HTML4 JS-enabled user shares a url with a JS-disabled user, the url does not work." - the only way to solve this is by just supporting states in HTML5 browsers and not HTML4 browsers - so not using a hash fallback at all. There are some cases when using the fallback is appropriate and others where it's not, make the correct judgement call for your use-case.
-- If you have multiple areas on your website that change (more than just one div called `#content`), or if you want to utilise multiple levels of ajaxable pages (e.g. pages as well as sub-pages) for further optimisation and a better experience then this requires some more server side work. Currently there is only the HTML4 jQuery Ajaxy + Zend Framework solution mentioned earlier. Plugins for HTML5 History.js + every darn CMS and Framework are coming soon.
+Okay okay... So what about HTML4 browsers, wouldn't they miss out on all this awesome HTML5 History API awesomeness? Well no and yes - it depends. This is where you need to make a serious decision and a lot of consideration. The question you have to ask yourself is - what is more important to me; supporting the rich web 2.0 ajax experience in HTML5 and HTML4 browsers while incurring the issues that are coupled with hashes when the site is accessed by a HTML4 user, or not incurring those issues by not supporting a rich web 2.0 ajax experience in HTML4 browsers. That is a decision that only you can make based on your websites use cases and audience.
 
-## TL;DR
 
-Hashbangs are not ideal. The intent behind the google crawlable ajax specification was so ajax'd content could be indexable by search engines. However, with html5 pushState and a little bit of work, you can get better results AND better compatibility, accessibility and maintainability.
+### Pulling it All Together
 
-## The End.
+Great, so all I need to do is use History.js, that code above and I've solved life? _Yep._ And if I want to support HTML4 browsers as the issues coupled with hashes aren't a biggie for me I can? _Yep._ And if I want to further optimise the AJAX responses I now know how? Yep. Well blimey that's awesome. _Thanks :)_
 
-Feel free to get in touch with me.
+
+### So what's next?
+
+History.js is as stable as it gets right now. The future is now towards CMS and Framework plugins (like that Zend Framework Action Helper) mentioned before to make the process of server-side optimisation easier; as well as javascript helpers to allow you to do that javascript stuff in one line of code; while still supporting advanced use cases such as sub-pages. These are all under active development by Benjamin Lupton (his contact details are in the footer). If you'd like to speed some development up of the sever-side plugins then get in contact with him and he'll be sure to help you out :)
+
+
+## The End
+
+Any comments, concerns, feedback, want to get in touch? Here are my details.
 
 ### Benjamin Lupton
 
@@ -105,7 +186,7 @@ Feel free to get in touch with me.
 
 ### Like it. Share it.
 
-Intelligent State Handling: Solutions for horrific hash/hashbang fallbacks and HTML5 History API (pushState) problems http://j.mp/etU7q6
+Intelligent State Handling: hashes, hashbang and pushState all have problems - though there is a solution http://j.mp/etU7q6
 
 ### Licensing
 
