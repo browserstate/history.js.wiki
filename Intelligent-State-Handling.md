@@ -16,12 +16,16 @@ Hashbangs (#!) and hashes (#) are not ideal; with a little bit of educated simpl
 
 These issues are unavoidable if hashes are used.
 
-1. There is now two urls for the same content
+1. There are now two urls for the same content
+
 	- `http://twitter.com/balupton` and `http://twitter.com/#!/balupton`
 	- `http://mywebsite.com/page1` and `http://mywebsite.com/#/page1`
+
 2. URLs get polluted if we did not start on the home page
+
 	- `http://www.facebook.com/balupton#!/balupton?sk=info`
 	- `http://mywebsite.com/page1#/page2`
+
 3. If a user shares a hashed url with a js-disabled user - the user will not get the right page.
 
 
@@ -31,7 +35,9 @@ These issues are generally coupled with the use of hashes despite them just bein
 
 1. Using the hashbang and inheriting its problems.
 2. Having no support for the traditional url at all, users are forced to use the hashed url; disabling the site for non-js users and search engines.
+
 	- `http://twitter.com/balupton` forces a redirect to `http://twitter.com/#!/balupton`
+
 3. Coding custom and separate AJAX controller actions the client and server side breaking DRY and graceful best practices
 
 
