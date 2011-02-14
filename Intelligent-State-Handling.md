@@ -124,7 +124,7 @@ So right now we have a crawlable ajax solution which is also incredibly optimise
 
 ### The HTML5 History API - Our Saviour
 
-Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) which is literally our saviour - it solves the issues coupled with hashes for all. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, all without changing the page! Yay! So let's look at what our updated code example will look like:
+Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) came out which is literally our saviour - it solves the issues coupled with hashes once and for all. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, all without changing the page! Yay! So let's look at what our updated code example will look like:
 
 	// Prepare our Variables
 	var
@@ -143,7 +143,8 @@ Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulati
 	$(window).bind('statechange',function(){
 		var
 			State = window.History.getState(),
-			url = State.url;
+			url = State.url,
+			relativeUrl = url.replace(rootUrl,'');
 		
 		// Ajax Request the Traditional Page
 		$.get(url,function(data){
