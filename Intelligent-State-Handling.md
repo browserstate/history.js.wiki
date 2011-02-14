@@ -23,7 +23,9 @@ These issues are unavoidable if hashes are used.
 	1. `http://www.facebook.com/balupton#!/balupton?sk=info`
 	2. `http://mywebsite.com/page1#/page2`
 3. If a user shares a hashed url with a js-disabled user - the user will not get the right page.
-
+4. Performance and experience issues when a hashed url is loaded.
+	1. When a user accesses `http://mywebsite.com/page1#/page2` the browser starts on `http://mywebsite.com/page1` then does the ajax request and loads in `page2` - causing two loads for the initial access instead of just one.
+	2. This is an experience issue as it is annoying for the user as they are either stuck on a "loading" page, or they start scrolling the initial page only for it to disappear and change to another page.
 
 ### Issues Coupled with Over-Engineering
 
