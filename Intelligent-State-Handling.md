@@ -189,7 +189,7 @@ Any comments, concerns, feedback, want to get in touch? Here are my details.
 
 ### Like it. Share it.
 
-Intelligent State Handling: hashes, hashbang and pushState all have problems - though there is a solution http://j.mp/etU7q6
+Intelligent State Handling: hashes, hashbang and pushState all have problems - though there is a solution [[http://j.mp/etU7q6]]
 
 ### Licensing
 
