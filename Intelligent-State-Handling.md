@@ -101,7 +101,7 @@ Any comments, concerns, feedback, want to get in touch? Here are my details.
 
 ### Like it. Share it.
 
-The hashbang, hashes and pushState all have issues, learn your options for Intelligent State Handling [[http://j.mp/etU7q6]]
+The hashbang, hashes and pushState all have issues, learn your options [[http://j.mp/etU7q6]]
 
 ### Licensing
 
