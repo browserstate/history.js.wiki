@@ -43,36 +43,7 @@ These issues are generally coupled with the use of hashes despite them just bein
 
 There is absolutely no need for the hashbang; it is credited to over-engineering on google's behalf. The following snippet of code is all that your traditional website needs to use hashes and provide rich ajax experiences, support search engines, js-disabled users and even google analytics:
 
-	// Prepare our Variables
-	var
-		$content = $('#content'),
-		rootUrl = document.location.protocol+'//'+(document.location.hostname||document.location.host);
-	
-	// Ajaxify our Internal Links
-	$('a[href^=/],a[href^='+rootUrl+']').bind('click',function(event){
-		var relativeUrl = $(this).attr('href').replace(rootUrl,'');
-		document.location.hash = relativeUrl;
-		event.preventDefault();
-		return false;
-	});
-	
-	// Hook into Hash Changes: e.g. http://mywebsite.com/#/page1
-	$(window).bind('hashchange',function(){
-		var
-			relativeUrl = '/'+document.location.hash.replace(/^\//,''),
-			fullUrl = rootUrl+relativeUrl;
-		
-		// Ajax Request the Traditional Page: e.g. http://mywebsite.com/page1
-		$.get(url,function(data){
-			// Find the content in the page's html, and apply it to our current page's content
-			$content.html($(data).find('#content'));
-			
-			// Inform Google Analytics of the change
-			if ( typeof pageTracker !== 'undefined' ) {
-				pageTracker._trackPageview(relativeUrl);
-			}
-		}
-	}
+[View the code snippet](https://gist.github.com/858093)
 
 What does this code do?
 
@@ -86,36 +57,7 @@ So already we have a crawlable ajax solution accessible by search engines and js
 
 So the above is great, but it still fetches the entire HTML of each page it does a AJAX request for - when really we just need the content of the page we want (the template without the layout). Let's utilise the following server side code in our page action:
 
-	<?php
-		// Our Page Action
-		public function pageAction ( ) {
-			// Prepare our variables for our view
-			// ...
-			
-			// Handle our view
-			return $this->awesomeRender('page.html');
-		}
-		
-		// Render Helper
-		public function awesomeRender ( $template ) {
-			// Get the full template path
-			$template_path = ...
-			
-			// Render the template
-			$template_html = $this->view->render($template_path);
-			
-			// Check for the XHR header
-			if ( IS_XHR ) {
-				// We are a AJAX Request, return just the template
-				$this->sendJson({'content':$template_html});
-			}
-			else {
-				// Wrap the Template HTML with the Layout and proceed as normal
-				// ...
-			}
-			
-			// Done
-		}
+[View the code snippet](https://gist.github.com/858091)
 
 What we do here is if `http://mywebsite.com/page1` is requested normally treat it just as normal rendering it with the layout, if it is requested via AJAX then return just the rendered template in a JSON response. This can easily be extended so we can send JSON data variables along with the rendered content. In fact [jQuery Ajaxy](http://balupton.com/sandbox/jquery-ajaxy) has supported these solutions out of the box since July 2008, as well as having a [Zend Framework Action Helper](https://github.com/balupton/balphp/blob/master/lib/Bal/Controller/Action/Helper/Ajaxy.php) to make these server-side optimisations easier and more powerful (supporting sub-pages/sub-templates, data attaching, caching, etc).
 
@@ -126,37 +68,7 @@ So right now we have a crawlable ajax solution which is also incredibly optimise
 
 Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) came out which is literally our saviour - it solves the issues coupled with hashes once and for all. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, all without changing the page! Yay! So let's look at what our updated code example will look like:
 
-	// Prepare our Variables
-	var
-		$content = $('#content'),
-		rootUrl = document.location.protocol+'//'+(document.location.hostname||document.location.host);
-	
-	// Ajaxify our Internal Links
-	$('a[href^=/],a[href^='+rootUrl+']').bind('click',function(event){
-		var $this = $(this), url = $this.attr('href'), title = $this.attr('title')||null;
-		window.History.pushState(null,title,url);
-		event.preventDefault();
-		return false;
-	});
-	
-	// Hook into State Changes
-	$(window).bind('statechange',function(){
-		var
-			State = window.History.getState(),
-			url = State.url,
-			relativeUrl = url.replace(rootUrl,'');
-		
-		// Ajax Request the Traditional Page
-		$.get(url,function(data){
-			// Find the content in the page's html, and apply it to our current page's content
-			$content.html($(data).find('#content'));
-			
-			// Inform Google Analytics of the change
-			if ( typeof pageTracker !== 'undefined' ) {
-				pageTracker._trackPageview(relativeUrl);
-			}
-		}
-	}
+[View the code snippet](https://gist.github.com/854622)
 
 Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though a optimist could come along and create a project called [History.js](https://github.com/balupton/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
 
