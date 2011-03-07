@@ -105,7 +105,11 @@ Any comments, concerns, feedback, want to get in touch? Here are my details.
 
 ### Like it. Share it.
 
-The hashbang, hashes and pushState all have issues, learn your options [[http://j.mp/etU7q6]]
+Sharing is by far the most valuable exercise you can do! Here are some pre-made tweets for you:
+
+- The hashbang, hashes and pushState all have issues; learn your options: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
+- Rich Internet Applications; Hello HTML5 History API, Goodbye Hashbang: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
+- Nice summary of state handling via the URL in modern web apps: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
 
 ### Licensing
 
