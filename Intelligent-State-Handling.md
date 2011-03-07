@@ -45,7 +45,7 @@ _**Some pretty bold statements follow;** especially as the statements challenge 
 
 ### Why The HashBang is Unnecessary
 
-Now yes, there is absolutely no need for the hashbang; it is credited to over-engineering on google's behalf. The following snippet of code is all that your traditional website needs to use hashes and provide rich ajax experiences, support search engines, js-disabled users and even google analytics:
+There is absolutely no need for the hashbang; it is credited to over-engineering on google's behalf. The following snippet of code is all that your traditional website needs to use hashes and provide rich ajax experiences, support search engines, js-disabled users and even google analytics:
 
 [View the code snippet](https://gist.github.com/858093)
 
