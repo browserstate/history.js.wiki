@@ -5,10 +5,6 @@ History.js uses the following workflow: http://nvie.com/posts/a-successful-git-b
 
 ## Testing
 
-### Preparation
-
-To test your changes, you will open up the file: `tests/.htaccess` and ensure that the URL is correct for wherever you have placed History.js on your webserver.
-
 ### Adding a Test
 
 Tests are located in the `tests/test.js` file. The testing framework is QUnit. Please ensure that the tests still run if you have made a change.
