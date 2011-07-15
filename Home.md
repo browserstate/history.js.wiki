@@ -1,4 +1,4 @@
-### [RTM](https://github.com/balupton/History.js)
+### [RTM](https://github.com/balupton/history.js)
 
 Read the Manual.
 
@@ -6,6 +6,11 @@ Read the Manual.
 ### [[Intelligent State Handling]]
 
 Hashbangs (#!), hashes (#) and even the HTML5 History API (pushState, popState) all have issues. This article will go through the issues with each one, their use cases, then provide the evolution of their solutions. At the end with little bit of educated simplicity you'll be able to achieve better results; in terms of a better experience for your users as well as better compatibility, accessibility and maintainability in your solutions.
+
+
+### [Who's Using History.js](https://github.com/balupton/history.js/wiki/Showcase)
+
+Check out other sites which are currently using History.js, or add your own! (note this page is very very new)
 
 
 ### [[Developers Guide]]
