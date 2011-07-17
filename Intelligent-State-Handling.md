@@ -87,10 +87,9 @@ Okay okay... So what about HTML4 browsers, wouldn't they miss out on all this aw
 Great, so all I need to do is use History.js, that code above and I've solved life? _Yep._ And if I want to support HTML4 browsers as the issues coupled with hashes aren't a biggie for me I can? _Yep._ And if I want to further optimise the AJAX responses I now know how? _Yep._ Well blimey that's awesome. _Thanks :)_
 
 
-### So what's next?
+### So What's Next?
 
-History.js is as stable as it gets right now. The future is now towards CMS and Framework plugins (like that Zend Framework Action Helper) mentioned before to make the process of server-side optimisation easier; as well as javascript helpers to allow you to do that javascript stuff in one line of code; while still supporting advanced use cases such as sub-pages. These are all under active development by Benjamin Lupton (his contact details are in the footer). If you'd like to speed some development up of the server-side plugins then get in contact with him and he'll be sure to help you out :)
-
+History.js is as stable as it gets right now. The future is with improved documentation, education, and extensions and frameworks surrounding it - such as integrations with other content management systems. They are all under active development by [Benjamin Lupton](http://balupton.com) but he can always do with your help. If you'd like to help in any way _(even if you're not sure how you can help out)_ then __please do__ get in contact with him - his details are in the footer :)
 
 ## The End
 
@@ -98,10 +97,11 @@ Any comments, concerns, feedback, want to get in touch? Here are my details.
 
 ### Benjamin Lupton
 
-- Website: [http://balupton.com](http://balupton.com)
-- Email: contact@balupton.com
+- Email: b@lupton.cc
 - Skype: balupton
-- Twitter: [balupton](http://twitter.com/balupton)
+- [Website](http://balupton.com)
+- [Twitter](http://twitter.com/balupton)
+- [Google+](https://plus.google.com/117485112588440259770)
 
 ### Like it. Share it.
 
@@ -110,6 +110,14 @@ Sharing is by far the most valuable exercise you can do! Here are some pre-made 
 - The hashbang, hashes and pushState all have issues; learn your options: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
 - Rich Internet Applications; Hello HTML5 History API, Goodbye Hashbang: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
 - Nice summary of state handling via the URL in modern web apps: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
+
+- The current state of the HTML5 History API across the different browsers, and why we need History.js - http://bit.ly/nUcW3L
+- The state of the HTML5 History API and why it isn't good enough - http://bit.ly/nUcW3L
+
+### Futher Reading
+
+- [The History.js Readme: Your guide to History.js](https://github.com/balupton/history.js)
+- [The state of the HTML5 History API and why it isn't good enough](https://github.com/balupton/history.js/wiki/The-State-of-the-HTML5-History-API)
 
 ### Licensing
 
