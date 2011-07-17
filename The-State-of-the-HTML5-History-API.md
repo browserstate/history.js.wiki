@@ -141,7 +141,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>No</td><!--iOS-->
 		<td>?</td><!--Opera-->
 		<td>?</td><!--IE-->
-		<td>No</td><!--History.js-->
+		<td>Yes</td><!--History.js-->
 	</tr>
 	<tr>
 		<td>Back buttons work with new states</td>
