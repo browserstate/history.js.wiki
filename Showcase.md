@@ -1,4 +1,4 @@
-It’s interesting to see how others are using History.js in their websites and applications. If you're the owner of a History.js powered website, or know of a website using History.js then add it here!
+It’s interesting to see how others are using History.js in their websites and applications. If you're the owner of a History.js powered website, or know of a website using History.js then add it here! While you're at it, why not find out what else is [under the site](http://underthesite.com/).
 
 - [Benjamin Lupton](http://balupton.com) ([source](https://github.com/balupton/balupton.docpad)) - Creator of History.js
 - [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
