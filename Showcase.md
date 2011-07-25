@@ -11,3 +11,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - Web5 - ([source](https://github.com/Hayman/web5))
 - Wesabe - ([source](https://github.com/wesabe/pfc))
 - Medic Dashboard - ([source](https://github.com/medic/medicdashboard))
+- [Mapalong](http://mapalong.com/)
