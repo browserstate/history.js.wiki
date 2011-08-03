@@ -1,6 +1,6 @@
-
 # The State of the HTML5 History API
 
+> This article should be considered a draft, the code snippets mentioned in it are not yet complete. However the information presented in this article is correct.
 
 ## Introduction
 
