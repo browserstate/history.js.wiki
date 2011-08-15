@@ -1,7 +1,5 @@
 # The State of the HTML5 History API
 
-> This article should be considered a draft, the code snippets mentioned in it are not yet complete. However the information presented in this article is correct.
-
 ## Introduction
 
 The HTML5 History API is hugely important as it finally allows us to create stateful web sites.
@@ -230,37 +228,7 @@ window.onpopstate = function(event){
 
 ### Ajax Usage
 
-Now say we want to ajaxify our entire website, we'll actually end up with a fair few lines of code as we need to:
-
-1. Discover our internal links on our website, and upgrade them so when they are clicked it loads in their content via ajax instead.
-
-	1. For this we need to detect our pages root url, so we can compare the links against it
-
-1. Create a page loader function which is passed a url from our internal links handler, and our `onpopstate`. This will:
-
-	1. Determine the absolute and relative urls from the passed url
-
-	1. Fade out our current page's content in anticipation of the new content
-
-	1. Send off an ajax request to the absolute url
-
-	1. Convert the response to a format jQuery will understand - as jQuery is only made to handle elements which go inside the body element, not elements made for the head element.
-
-	1. Extract the page's title and set `document.title` and the title element to it
-
-	1. Scan for our new page's url in our menu items, and mark the menu link for our new page as active and the others as inactive
-
-	1. Finish the current content's fadeout animation
-
-	1. Update the current content with the new page's content
-
-	1. Scroll to the new current content so the user is directed to the right place - rather than them ending up looking at the footer or something instead of your page's content due to the height shift with the content change
-
-	1. Inform Google Analytics and other tracking software about the page change
-
-	1. Check if we were sent by `onpopstate` or an internal link, if we were sent by an internal link then push the new state with any data we want, the page's title, and the absolute url.
-
-[Click here to see the entire code snippet which does all of this](https://gist.github.com/854622)
+Now say we want to ajaxify our entire website, we'll actually end up with a fair few lines of code as there are a lot of things we have to take into consideration. [Because of this, the code snippet and explanation for ajax usage has been abstracted from this article and you can find it by clicking here](https://gist.github.com/1145804)
 
 
 ## Problems & Solutions
@@ -287,7 +255,7 @@ Given those problems, what are the solutions? There are two:
 
 Luckily, fortunately, blissfully, someone figured the HTML5 History API was too darn important to give up on and decided to pursue option 2. The result is [Benjamin Lupton's](http://balupton.com) [History.js](https://github.com/balupton/history.js) - so thankyou Benjamin!
 
-[Click here to see the earlier code snippet updated for History.js](https://gist.github.com/854622)
+[Click here to see the earlier ajax usage code snippet updated for History.js](https://gist.github.com/854622)
 
 [Click here to try that updated code snippet with History.js on a real website](https://balupton.com)
 
@@ -315,7 +283,7 @@ Sharing is by far the most valuable exercise you can do! Here are some pre-made 
 - The current state of the HTML5 History API across the different browsers, and why we need History.js - http://bit.ly/nUcW3L
 - The state of the HTML5 History API and why it isn't good enough - http://bit.ly/nUcW3L
 
-### Futher Reading
+### Further Reading
 
 - [The History.js Readme: Your guide to History.js](https://github.com/balupton/history.js)
 - [Intelligent State Handling: The evolution from hashes, to hashbangs to the HTML5 History API](https://github.com/balupton/history.js/wiki/Intelligent-State-Handling)
