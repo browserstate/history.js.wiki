@@ -46,7 +46,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<th>Minimum Working Version</th>
 		<td>4</td><!--Firefox-->
 		<td>8</td><!--Chrome-->
-		<td>5</td><!--Safari-->
+		<td>5.0</td><!--Safari-->
 		<td>4.3</td><!--iOS-->
 		<td>None</td><!--Opera-->
 		<td>None</td><!--IE-->
@@ -126,7 +126,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>States still fire when busy <sup><a href="https://bugs.webkit.org/show_bug.cgi?id=42940">report</a></sup></td>
 		<td>Yes</td><!--Firefox-->
 		<td>Yes</td><!--Chrome-->
-		<td>No</td><!--Safari-->
+		<td>5.1+</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>No</td><!--Opera-->
 		<td>?</td><!--IE-->
@@ -136,7 +136,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Can replace a hashed url <sup><a href="https://bugs.webkit.org/show_bug.cgi?id=56249">report</a></sup></td>
 		<td>Yes</td><!--Firefox-->
 		<td>Yes</td><!--Chrome-->
-		<td>No</td><!--Safari-->
+		<td>5.1+</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>?</td><!--Opera-->
 		<td>?</td><!--IE-->
