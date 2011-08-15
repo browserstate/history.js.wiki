@@ -158,7 +158,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>Yes</td><!--Safari-->
 		<td>Yes</td><!--iOS-->
-		<td>Yes/td><!--Opera-->
+		<td>Yes</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
