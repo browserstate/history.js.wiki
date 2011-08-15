@@ -98,7 +98,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
-		<td>?</td><!--Opera-->
+		<td>No</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Only on state changes</td><!--History.js-->
 	</tr>
@@ -108,7 +108,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
-		<td>?</td><!--Opera-->
+		<td>Yes</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Only on anchor changes</td><!--History.js-->
 	</tr>
@@ -118,7 +118,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>Yes</td><!--Safari-->
 		<td>Yes</td><!--iOS-->
-		<td>11.5+</td><!--Opera-->
+		<td>11.5+ (before hashes would fail to apply)</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
@@ -128,7 +128,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>5.1+</td><!--Safari-->
 		<td>No</td><!--iOS-->
-		<td>11.5+</td><!--Opera-->
+		<td>11.5+ (before hashes would fail to apply)</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
@@ -138,7 +138,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>5.1+</td><!--Safari-->
 		<td>No</td><!--iOS-->
-		<td>?</td><!--Opera-->
+		<td>Yes</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
@@ -148,7 +148,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>Yes</td><!--Safari-->
 		<td>4.3+</td><!--iOS-->
-		<td>11.5+</td><!--Opera-->
+		<td>Yes</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
@@ -158,7 +158,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>Yes</td><!--Safari-->
 		<td>Yes</td><!--iOS-->
-		<td>11.5+</td><!--Opera-->
+		<td>Yes/td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
@@ -168,7 +168,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>No</td><!--Chrome-->
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
-		<td>?</td><!--Opera-->
+		<td>No</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
