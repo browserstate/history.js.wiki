@@ -31,6 +31,8 @@ However, just because those browsers have implemented the HTML5 History API, the
 
 ### Coherence
 
+_Note: Each table Yes/No should also be accompanied with the version which this happens in. As a few changes have occurred throughout the versions._
+
 <table>
 	<tr>
 		<th></th>
@@ -88,7 +90,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 		<td>Yes</td><!--Chrome-->
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
-		<td>?</td><!--Opera-->
+		<td>No</td><!--Opera-->
 		<td>?</td><!--IE-->
 		<td>No</td><!--History.js-->
 	</tr>
