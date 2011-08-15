@@ -85,9 +85,19 @@ _Note: Each table Yes/No should also be accompanied with the version which this 
 		<td>No</td><!--History.js-->
 	</tr>
 	<tr>
-		<td>Initial <code>onhashchange</code></td>
+		<td>Initial <code>onhashchange</code> without a hash in the url</td>
 		<td>No</td><!--Firefox-->
-		<td>Yes</td><!--Chrome-->
+		<td>No</td><!--Chrome-->
+		<td>No</td><!--Safari-->
+		<td>No</td><!--iOS-->
+		<td>No</td><!--Opera-->
+		<td>?</td><!--IE-->
+		<td>No</td><!--History.js-->
+	</tr>
+	<tr>
+		<td>Initial <code>onhashchange</code> with a hash in the url</td>
+		<td>No</td><!--Firefox-->
+		<td>No</td><!--Chrome-->
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>No</td><!--Opera-->
