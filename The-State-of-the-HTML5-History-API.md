@@ -31,7 +31,7 @@ However, just because those browsers have implemented the HTML5 History API, the
 
 ### Coherence
 
-_Note: Each table Yes/No should also be accompanied with the version which this happens in. As a few changes have occurred throughout the versions._
+_Note: Each Yes/No should also be accompanied with the version which this happens in. As a few changes have occurred throughout the versions. Ideally, having an automated test suite to detect these differences would be the bomb, though some of these differences do require manual testing, alas an automatic test suite will really speed things up._
 
 <table>
 	<tr>
