@@ -13,3 +13,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - Medic Dashboard - ([source](https://github.com/medic/medicdashboard))
 - [Mapalong](http://mapalong.com/)
 - [Vans RebelJam](http://rebeljam.com/)
+- [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
