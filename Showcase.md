@@ -14,4 +14,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - [Mapalong](http://mapalong.com/)
 - [Vans RebelJam](http://rebeljam.com/)
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
-- [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History API, trying to take over the whole site.  Work in progress.
+- [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
