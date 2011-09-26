@@ -27,9 +27,6 @@ Discover the people behind the community here :-) If you're using History.js, be
 
 Looking to learn more about History.js in real life? Check out the latest events or host your own.
 
-## [[Tips & Tricks]]
-
-Nifty collection of crowd-sourced tips and tricks for History.js :)
 
 ## [IRC](irc://irc.freenode.net/history.js)
 
