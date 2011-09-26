@@ -10,22 +10,22 @@ Got a quick question? Or know a nifty answer that you think others will benefit 
 
 ## [Articles and Guides](https://github.com/balupton/history.js/wiki/Articles)
 
-Discover or post history.js related articles and guides here. Great for getting started and learning new things.
+Discover or post History.js related articles and guides here. Great for getting started and learning new things.
 
 
 ## [Showcase and Examples](https://github.com/balupton/history.js/wiki/Showcase)
 
-Want to check out websites which are using DocPad, this is the place. Also, as soon as you get your own DocPad website up, be sure to add it here :-)
+Want to check out websites which are using History.js, this is the place. Also, as soon as you get your own DocPad website up, be sure to add it here :-)
 
 
 ## [The Community](https://github.com/balupton/history.js/wiki/Users)
 
-Discover the people behind the community here :-) If you're using DocPad, be sure to add yourself to the list as well :-)
+Discover the people behind the community here :-) If you're using History.js, be sure to add yourself to the list as well :-)
 
 
 ## [Events and Competitions](https://github.com/balupton/history.js/wiki/Events)
 
-Looking to learn more about DocPad in real life? Check out the latest events or host your own.
+Looking to learn more about History.js in real life? Check out the latest events or host your own.
 
 ## [[Tips & Tricks]]
 
