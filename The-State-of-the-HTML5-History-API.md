@@ -269,7 +269,7 @@ Luckily, fortunately, blissfully, someone figured the HTML5 History API was too 
 
 [Click here to see the earlier ajax usage code snippet updated for History.js](https://gist.github.com/854622)
 
-[Click here to try that updated code snippet with History.js on a real website](https://balupton.com)
+[Click here to try that updated code snippet with History.js on a real website](http://balupton.com)
 
 
 ## The Future
