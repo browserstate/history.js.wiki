@@ -1,28 +1,38 @@
-### [RTM](https://github.com/balupton/history.js)
+## Welcome
 
-Read the Manual.
-
-
-### [[Intelligent State Handling]]
-
-Hashbangs (#!), hashes (#) and even the HTML5 History API (pushState, popState) all have issues. This article will go through the issues with each one, their use cases, then provide the evolution of their solutions. At the end with little bit of educated simplicity you'll be able to achieve better results; in terms of a better experience for your users as well as better compatibility, accessibility and maintainability in your solutions.
+Welcome to the life blood of History.js! The community!
 
 
-### [[The State of the HTML5 History API]]
+## [Frequently Asked Questions](https://github.com/balupton/history.js/wiki/FAQ)
 
-Every single web browser implements the HTML5 History API differently. Learn why History.js is a necessity for working with the HTML5 History API.
-
-
-### [[Tips & Tricks]]
-
-Nifty collection of crowd-sourced tips and tricks for History.js :)
+Got a quick question? Or know a nifty answer that you think others will benefit from. Check out the FAQ.
 
 
-### [Who's Using History.js](https://github.com/balupton/history.js/wiki/Showcase)
+## [Articles and Guides](https://github.com/balupton/history.js/wiki/Articles)
 
-Check out other sites which are currently using History.js, or add your own! (note this page is very very new)
+Discover or post history.js related articles and guides here. Great for getting started and learning new things.
 
 
-### [[Developers Guide]]
+## [Showcase and Examples](https://github.com/balupton/history.js/wiki/Showcase)
 
-Contribute to History.js
+Want to check out websites which are using DocPad, this is the place. Also, as soon as you get your own DocPad website up, be sure to add it here :-)
+
+
+## [The Community](https://github.com/balupton/history.js/wiki/Users)
+
+Discover the people behind the community here :-) If you're using DocPad, be sure to add yourself to the list as well :-)
+
+
+## [Events and Competitions](https://github.com/balupton/history.js/wiki/Events)
+
+Looking to learn more about DocPad in real life? Check out the latest events or host your own.
+
+
+## [IRC](irc://irc.freenode.net/history.js)
+
+Want to chat? Join the `#history.js` channel on any freenode server :-)
+
+
+## [Everything Else](https://github.com/balupton/history.js/wiki/_pages)
+
+Can't find what you're looking for? Check here for the complete listing of all the pages in this wiki.
