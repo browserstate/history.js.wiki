@@ -1,10 +1,10 @@
-If you're using docpad, then definitely introduce yourself here so the community can get to know you :-) Some good details to list are:
+If you're using History.js, then definitely introduce yourself here so the community can get to know you :-) Some good details to list are:
 
 - **Your name**
   - Your location
   - Your websites
   - Your tagline (a 140 character introduction)
-  - Why you love docpad (approx. 140 characters)
+  - Why you love History.js (approx. 140 characters)
 
 
 ## Maintainers
