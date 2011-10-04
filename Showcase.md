@@ -17,3 +17,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [xctravels.com](http://xctravels.com) - Volvo cross country travels
+- [Meeho](http://www.meeho.net/) - History.js implemented in their upcoming new version
