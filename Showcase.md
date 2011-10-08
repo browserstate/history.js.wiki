@@ -18,3 +18,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [xctravels.com](http://xctravels.com) - Volvo cross country travels
 - [Meeho](http://www.meeho.net/) - History.js implemented in their upcoming new version
+- [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
