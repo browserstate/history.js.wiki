@@ -20,3 +20,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - [Meeho](http://www.meeho.net/) - History.js implemented in their upcoming new version
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
 - [Nestseekers Facebook app](http://facebook.com/nestseekers) - A mini version of the main site embedded inside a Facebook Page iframe.
+- [Lamborghini](http://www.lamborghini.com/en/company/profile/) - Uses History.js for the back/forward navigation only (no hijaxing)
