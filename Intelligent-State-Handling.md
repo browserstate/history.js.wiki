@@ -9,7 +9,7 @@ Hashbangs (#!), hashes (#) and even the HTML5 History API (pushState, popState) 
 	1. Have the traditional url that we are use to `http://mywebsite.com/page1` redirect to `http://mywebsite.com/#!page1`
 	2. Code an `onhashchange` event which hooks into `http://mywebsite.com/#!page1` and send a ajax request off to some custom server-side code made to handle that ajax
 	3. Ensure that `http://mywebsite.com?_escaped_fragment_=page1` is exactly the same of what we would have traditionally expected to be at `http://mywebsite.com/page1` and have it accessible via search Engines
-2. Your website will no longer work for js-disabled users and is no longer crawlable by search engines other than Google (a sitemap will have to be provided to them).
+2. Your website will no longer work for js-disabled users [Note: This depends on your solution for #1.1 above. A client-side javascript redirect, while more costly for the average request, would support rendering the expected page for js-disabled visitors.] and is no longer crawlable by search engines other than Google (a sitemap will have to be provided to them).
 
 
 ### Issues Coupled with Hashes
