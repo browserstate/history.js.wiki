@@ -12,7 +12,7 @@ This works by pushing or replacing _states_ via `history.pushState(data,title,ur
 
 Before the HTML5 History API we had to implement hacking workarounds such as transforming the traditional anchor in a url, into a stateful hash. Which caused and is still causing the web to break for search engines and javascript disabled users for websites which implement the hash workaround.
 
-The HTML5 History API should provide us with a way forward, but it does still have it's problems which libraries such as History.js attempt to resolve.
+The HTML5 History API should provide us with a way forward, but it does still have its problems which libraries such as History.js attempt to resolve.
 
 
 ## Browser Implementations
@@ -221,7 +221,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 
 ### Basic Usage
 
-The HTML5 History API in it's most basic form is expected to be used like so
+The HTML5 History API in its most basic form is expected to be used like so
 
 ``` javascript
 var myNewState = {
