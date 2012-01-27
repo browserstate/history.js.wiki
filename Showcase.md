@@ -12,6 +12,7 @@ It’s interesting to see how others are using History.js in their websites and 
 - Wesabe - ([source](https://github.com/wesabe/pfc))
 - Medic Dashboard - ([source](https://github.com/medic/medicdashboard))
 - [Mapalong](http://mapalong.com/)
+- [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
 - [Vans RebelJam](http://rebeljam.com/)
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
