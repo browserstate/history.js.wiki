@@ -24,3 +24,4 @@ It’s interesting to see how others are using History.js in their websites and 
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
 - Web5 - ([source](https://github.com/Hayman/web5))
 - Wesabe - ([source](https://github.com/wesabe/pfc))
+- [NoviumDesign](http://noviumdesign.se/) - Uses History.js extensively in combination with animations
