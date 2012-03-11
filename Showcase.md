@@ -1,4 +1,6 @@
-It’s interesting to see how others are using History.js in their websites and applications. If you're the owner of a History.js powered website, or know of a website using History.js then add it here! While you're at it, why not find out what else is [under the site](http://underthesite.com/). _Sorted alphabetically._
+It’s interesting to see how others are using History.js in their websites and applications. If you're the owner of a History.js powered website, or know of a website using History.js then add it here! While you're at it, why not find out what else is [under the site](http://underthesite.com/).
+
+_Sorted alphabetically._
 
 - [Basecamp](https://basecamp.com/) - Basecamp is the world’s most popular web app for storing, coordinating, and managing your company’s projects, tasks, discussions, and decisions.
 - [Benjamin Lupton](http://balupton.com) ([source](https://github.com/balupton/balupton.docpad)) - Creator of History.js
@@ -13,6 +15,7 @@ It’s interesting to see how others are using History.js in their websites and 
 - [Melissa George](http://melissageorge.co.uk/) - Ajaxification by History.js
 - [Metalab's Flow Homepage](http://www.getflow.com/) - Uses History.js to ajaxify their Flow application's homepage
 - [Nestseekers Facebook app](http://facebook.com/nestseekers) - A mini version of the main site embedded inside a Facebook Page iframe.
+- [NoviumDesign](http://noviumdesign.se/) - Uses History.js extensively in combination with animations
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [Spiffy UI](http://www.spiffyui.org/) ([source](http://code.google.com/p/spiffyui/)) - Using History.js in their GWT Made Easy framework
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
@@ -25,4 +28,3 @@ It’s interesting to see how others are using History.js in their websites and 
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
 - Web5 - ([source](https://github.com/Hayman/web5))
 - Wesabe - ([source](https://github.com/wesabe/pfc))
-- [NoviumDesign](http://noviumdesign.se/) - Uses History.js extensively in combination with animations
