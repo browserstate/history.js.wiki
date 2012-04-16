@@ -2,6 +2,8 @@
 
 Welcome to the life blood of History.js! The community!
 
+Feel free to edit this wiki, to make it better in any way you wish. If something can be improved, feel free to make the change yourself.
+
 
 ## [Frequently Asked Questions](https://github.com/balupton/history.js/wiki/FAQ)
 
