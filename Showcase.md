@@ -28,4 +28,4 @@ _Sorted alphabetically._
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
 - Web5 - ([source](https://github.com/Hayman/web5))
 - Wesabe - ([source](https://github.com/wesabe/pfc))
-- CollabFinder - ([source](http://collabfinder.com)) - Ajax search feature powered by History.js
+- [CollabFinder](http://collabfinder.com) - Ajax search feature powered by History.js
