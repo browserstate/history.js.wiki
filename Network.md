@@ -1,3 +1,5 @@
+This page (like the rest of the wiki too) is community maintained, so feel free to update and improve it yourself :)
+
 ## Known Issues
 
 A quick listing of known issue with History.js, with links to the forks that fix them.
