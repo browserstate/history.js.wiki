@@ -4,7 +4,7 @@ Feel free to edit this wiki, to make it better in any way you wish. If something
 
 
 ## [Network](https://github.com/balupton/history.js/wiki/Network)
-Covers Known Issues, Forks and Consultants.
+Covers Known Issues, Forks, Consultants and Jobs.
 
 ## [Frequently Asked Questions](https://github.com/balupton/history.js/wiki/FAQ)
 Got question, look here. Know something nifty, then add it here.
