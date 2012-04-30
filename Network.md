@@ -2,13 +2,13 @@
 
 A quick listing of known issue with History.js, with links to the forks that fix them.
 
-- ...
+- [A full issue listing can be found here](https://github.com/balupton/history.js/issues)
 
 ## Forks
 
 This is a listing of all the different "editions" of History.js (aka forks). For instance, if someone has added a new feature, or fixed a bug, they can fork History.js and maintain their own copy. For listings, be sure to list what makes your fork different.
 
-- ...
+- [A full fork listing can be found here](https://github.com/balupton/history.js/pulls)
 
 ## Consultants
 
