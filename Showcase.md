@@ -17,6 +17,7 @@ _Sorted alphabetically._
 - [Nestseekers Facebook app](http://facebook.com/nestseekers) - A mini version of the main site embedded inside a Facebook Page iframe.
 - [NoviumDesign](http://noviumdesign.se/) - Uses History.js extensively in combination with animations
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
+- [Site ekle](http://www.bedava100.net/) - Uses History.js for the back/forward navigation
 - [Spiffy UI](http://www.spiffyui.org/) ([source](http://code.google.com/p/spiffyui/)) - Using History.js in their GWT Made Easy framework
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
