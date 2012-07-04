@@ -2,7 +2,7 @@ It’s interesting to see how others are using History.js in their websites and 
 
 _Sorted alphabetically._
 
-- [Alive WordPress Theme](http://www.spaceheadconcepts.com/alive-wordpress-theme/) - A premium creative WordPress theme using History.js for complete ajax navigation.
+- [Alive WordPress Theme](http://www.spaceheadconcepts.com/blog/premium-wordpress-themes/alive-premium-wordpress-theme/) - A premium creative WordPress theme using History.js for complete ajax navigation.
 - [Basecamp](https://basecamp.com/) - Basecamp is the world’s most popular web app for storing, coordinating, and managing your company’s projects, tasks, discussions, and decisions.
 - [Benjamin Lupton](http://balupton.com) ([source](https://github.com/balupton/balupton.docpad)) - Creator of History.js
 - [Blueline](http://blueline.rsw.me.uk/) - ([source](https://github.com/bobwallis/Blueline)) - Using History.js with autocomplete search
