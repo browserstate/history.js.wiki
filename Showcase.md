@@ -8,6 +8,7 @@ _Sorted alphabetically._
 - [Blueline](http://blueline.rsw.me.uk/) - ([source](https://github.com/bobwallis/Blueline)) - Using History.js with autocomplete search
 - [Cameron Spear](http://cameronspear.com/) - Modified for sweet slide transition (check out blog's previous and next buttons, especially!)
 - [Codegram](http://codegram.com/work) - Neat usage of CSS3 animations with state changes on their Clients & Work Page
+- [Crafted Pixelz](http://craftedpixelz.co.uk/) 
 - [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
 - [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
 - [Joshfire Framework](http://framework.joshfire.com/) - ([source](https://github.com/joshfire/joshfire-framework))
