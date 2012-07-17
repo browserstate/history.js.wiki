@@ -36,3 +36,4 @@ _Sorted alphabetically._
 - Wesabe - ([source](https://github.com/wesabe/pfc))
 - [CollabFinder](http://collabfinder.com) - Ajax search feature powered by History.js
 - [contentino.eu](http://contentino.eu/products/search/) - Asynchronous product search (pre-Alpha) with history powered by History.js
+- [Digital Networks del Perú S.A.C](http://www.diginetperu.com) - IT Services Company powered by History.js
