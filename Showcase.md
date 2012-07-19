@@ -5,6 +5,7 @@ _Sorted alphabetically._
 - [Alive WordPress Theme](http://www.spaceheadconcepts.com/blog/premium-wordpress-themes/alive-premium-wordpress-theme/) - A premium creative WordPress theme using History.js for complete ajax navigation.
 - [Basecamp](https://basecamp.com/) - Basecamp is the world’s most popular web app for storing, coordinating, and managing your company’s projects, tasks, discussions, and decisions.
 - [Benjamin Lupton](http://balupton.com) ([source](https://github.com/balupton/balupton.docpad)) - Creator of History.js
+- [Bi-Arch (architects)](http://bi-arch.ch/) - Using History.js to remove the separation of navigation and content areas.
 - [Blueline](http://blueline.rsw.me.uk/) - ([source](https://github.com/bobwallis/Blueline)) - Using History.js with autocomplete search
 - [Cameron Spear](http://cameronspear.com/) - Modified for sweet slide transition (check out blog's previous and next buttons, especially!)
 - [Codegram](http://codegram.com/work) - Neat usage of CSS3 animations with state changes on their Clients & Work Page
