@@ -8,6 +8,7 @@ _Sorted alphabetically._
 - [Bi-Arch (architects)](http://bi-arch.ch/) - Using History.js to remove the separation of navigation and content areas.
 - [Blueline](http://blueline.rsw.me.uk/) - ([source](https://github.com/bobwallis/Blueline)) - Using History.js with autocomplete search
 - [Cameron Spear](http://cameronspear.com/) - Modified for sweet slide transition (check out blog's previous and next buttons, especially!)
+- [Codecollision](http://www.codecollision.com/) - Serves server template or JSON by appending /json/ to URL. A Django template renders the server response, Underscore template for JSON response. 
 - [Codegram](http://codegram.com/work) - Neat usage of CSS3 animations with state changes on their Clients & Work Page
 - [Crafted Pixelz](http://craftedpixelz.co.uk/) 
 - [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
