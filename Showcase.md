@@ -31,7 +31,7 @@ _Sorted alphabetically._
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
 - [Vans RebelJam](http://rebeljam.com/)
 - [xctravels.com](http://xctravels.com) - Volvo cross country travels
-- Exhibit3 - ([source](https://github.com/distobj/exhibit3))
+- Exhibit3 - ([source](https://github.com/zepheira/exhibit3))
 - Medic Dashboard - ([source](https://github.com/medic/medicdashboard))
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
 - [Joe Konell](http://www.webmastersitesi.com/)
