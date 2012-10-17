@@ -12,6 +12,7 @@ _Sorted alphabetically._
 - [Codegram](http://codegram.com/work) - Neat usage of CSS3 animations with state changes on their Clients & Work Page
 - [Crafted Pixelz](http://craftedpixelz.co.uk/) 
 - [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
+- [Dominie Press ](http://www.dominie.com.sg/) - Full-Ajax driven site using my own personal ([source](http://github.com/glidias/Kilogaiajax)Kilogaiajax) framework. Server didn't support Apache mod-rewrite, so hashed urls were still used for deeplinking within html pages. Uses SWFAddress entirely as a HTML4 fallback rather than History.js's implementation.
 - [Digimedia ENVISION - Web Design & Development in Finland](http://envision.fi)
 - [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
 - [Helene France](http://helenefrance.com/) - Uses the [this gist](https://gist.github.com/854622) to hijack calls. Fancy animation between sections. (fashion site)
