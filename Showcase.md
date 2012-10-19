@@ -10,12 +10,16 @@ _Sorted alphabetically._
 - [Cameron Spear](http://cameronspear.com/) - Modified for sweet slide transition (check out blog's previous and next buttons, especially!)
 - [Codecollision](http://www.codecollision.com/) - Serves server template or JSON by appending /json/ to URL. A Django template renders the server response, Underscore template for JSON response. 
 - [Codegram](http://codegram.com/work) - Neat usage of CSS3 animations with state changes on their Clients & Work Page
+- [CollabFinder](http://collabfinder.com) - Ajax search feature powered by History.js
+- [contentino.eu](http://contentino.eu/products/search/) - Asynchronous product search (pre-Alpha) with history powered by History.js
 - [Crafted Pixelz](http://craftedpixelz.co.uk/) 
+- [Digimedia ENVISION - Web Design & Development in Finland](http://envision.fi)
+- [Digital Networks del Perú S.A.C](http://www.diginetperu.com) - IT Services Company powered by History.js
 - [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
 - [Dominie Press ](http://www.dominie.com.sg/) - A full-Ajax driven site utilizing [Kilogaiajax](http://github.com/glidias/Kilogaiajax) framework. SWFAddress was used entirely as a HTML4 fallback rather than History.js's implementation.
-- [Digimedia ENVISION - Web Design & Development in Finland](http://envision.fi)
-- [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
 - [Helene France](http://helenefrance.com/) - Uses the [this gist](https://gist.github.com/854622) to hijack calls. Fancy animation between sections. (fashion site)
+- [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
+- [Joe Konell](http://www.webmastersitesi.com/)
 - [Joshfire Framework](http://framework.joshfire.com/) - ([source](https://github.com/joshfire/joshfire-framework))
 - [Lamborghini](http://www.lamborghini.com/en/company/profile/) - Uses History.js for the back/forward navigation only (no hijaxing)
 - [Mapalong](http://mapalong.com/)
@@ -30,14 +34,11 @@ _Sorted alphabetically._
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
+- [Ustream](http://www.ustream.tv/)
 - [Vans RebelJam](http://rebeljam.com/)
 - [xctravels.com](http://xctravels.com) - Volvo cross country travels
 - Exhibit3 - ([source](https://github.com/zepheira/exhibit3))
 - Medic Dashboard - ([source](https://github.com/medic/medicdashboard))
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
-- [Joe Konell](http://www.webmastersitesi.com/)
 - Web5 - ([source](https://github.com/Hayman/web5))
 - Wesabe - ([source](https://github.com/wesabe/pfc))
-- [CollabFinder](http://collabfinder.com) - Ajax search feature powered by History.js
-- [contentino.eu](http://contentino.eu/products/search/) - Asynchronous product search (pre-Alpha) with history powered by History.js
-- [Digital Networks del Perú S.A.C](http://www.diginetperu.com) - IT Services Company powered by History.js
