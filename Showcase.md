@@ -33,6 +33,7 @@ _Sorted alphabetically._
 - [Spiffy UI](http://www.spiffyui.org/) ([source](http://code.google.com/p/spiffyui/)) - Using History.js in their GWT Made Easy framework
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
+- [Trusted Audiobooks](http://trustedaudiobooks.com/) - Uses History.js for the back/forward page navigation to ensure the jPlayer audio previews play uninterrupted. History.js proven as an excellent alternative to messy IFRAME solutions for persistent audio playback.
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
 - [Ustream](http://www.ustream.tv/)
 - [Vans RebelJam](http://rebeljam.com/)
