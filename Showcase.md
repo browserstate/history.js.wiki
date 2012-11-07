@@ -38,6 +38,7 @@ _Sorted alphabetically._
 - [Ustream](http://www.ustream.tv/)
 - [Vans RebelJam](http://rebeljam.com/)
 - [xctravels.com](http://xctravels.com) - Volvo cross country travels
+- [YulePlay](http://yuleplay.com) - Continuously browse website while listening to Christmas music
 - Exhibit3 - ([source](https://github.com/zepheira/exhibit3))
 - Medic Dashboard - ([source](https://github.com/medic/medicdashboard))
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
