@@ -30,6 +30,7 @@ _Sorted alphabetically._
 - [NoviumDesign](http://noviumdesign.se/) - Uses History.js extensively in combination with animations
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [Site ekle](http://www.bedava100.net/) - Uses History.js for the back/forward navigation
+- [SoSimpull Music](http://www.sosimpull.com/) ([source](http://www.sosimpull.com)) - Using History.js to handle on the fly content loading so that the music player can continue to play.
 - [Spiffy UI](http://www.spiffyui.org/) ([source](http://code.google.com/p/spiffyui/)) - Using History.js in their GWT Made Easy framework
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
