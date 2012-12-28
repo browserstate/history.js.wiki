@@ -18,7 +18,7 @@ This is a listing of all the different "editions" of History.js (aka forks). For
 
 Have you implemented History.js before? The request for talented people is overwhelming, list your details here and no doubt someone will get in contact.
 
-- [Benjamin Lupton](http://balupton.com) - b@lupton.cc - author of History.js, use for corporate support, training and consulting
+- [Benjamin Lupton](http://balupton.com) via [Bevry](http://bevry.me/support) - author of History.js, use for corporate support, training and consulting
 
 
 ## Jobs
