@@ -30,4 +30,4 @@ Does your company use History.js a lot, do you need someone? Post your job listi
 
 ## IRC Channel
 
-History.js has an IRC Channel on `history.js` on freenode. [Webchat available.](http://webchat.freenode.net/?channels=history.js)
+History.js has an IRC Channel at `history.js` on freenode. [Webchat available.](http://webchat.freenode.net/?channels=history.js)
