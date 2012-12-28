@@ -1,10 +1,12 @@
 This page (like the rest of the wiki too) is community maintained, so feel free to update and improve it yourself :)
 
+
 ## Known Issues
 
 A quick listing of known issue with History.js, with links to the forks that fix them.
 
 - [A full issue listing can be found here](https://github.com/balupton/history.js/issues)
+
 
 ## Forks
 
@@ -14,6 +16,14 @@ This is a listing of all the different "editions" of History.js (aka forks). For
 - [Safari 4.0.x fixes](https://github.com/balupton/history.js/pull/150) by [drd](https://github.com/drd)
 - [A full fork listing can be found here](https://github.com/balupton/history.js/pulls)
 
+
+## Jobs
+
+Does your company use History.js a lot, do you need someone? Post your job listing here.
+
+- ...
+
+
 ## Consultants
 
 Have you implemented History.js before? The request for talented people is overwhelming, list your details here and no doubt someone will get in contact.
@@ -21,11 +31,9 @@ Have you implemented History.js before? The request for talented people is overw
 - [Benjamin Lupton](http://balupton.com) via [Bevry](http://bevry.me/support) - author of History.js, use for corporate support, training and consulting
 
 
-## Jobs
+## Support Forum
 
-Does your company use History.js a lot, do you need someone? Post your job listing here.
-
-- ...
+You can use our [StackOverflow Forum](http://stackoverflow.com/questions/tagged/history.js) by using the `history.js` tag with your questions.
 
 
 ## IRC Channel
