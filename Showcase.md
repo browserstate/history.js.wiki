@@ -27,7 +27,6 @@ _Sorted alphabetically._
 - [Melissa George](http://melissageorge.co.uk/) - Ajaxification by History.js
 - [Metalab's Flow Homepage](http://www.getflow.com/) - Uses History.js to ajaxify their Flow application's homepage
 - [Nestseekers Facebook app](http://facebook.com/nestseekers) - A mini version of the main site embedded inside a Facebook Page iframe.
-- [NoviumDesign](http://noviumdesign.se/) - Uses History.js extensively in combination with animations
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [Site ekle](http://www.bedava100.net/) - Uses History.js for the back/forward navigation
 - [SoSimpull Music](http://www.sosimpull.com/) ([source](http://www.sosimpull.com)) - Using History.js to handle on the fly content loading so that the music player can continue to play.
