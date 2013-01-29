@@ -14,6 +14,7 @@ This is a listing of all the different "editions" of History.js (aka forks). For
 
 - [Dogo 1.7 Adapter](https://github.com/balupton/history.js/pull/172) by @lakinwecker
 - [Safari 4.0.x fixes](https://github.com/balupton/history.js/pull/150) by [drd](https://github.com/drd)
+- [Active supported and developed History.js fork](https://github.com/andreasbernhard/history.js)
 - [A full fork listing can be found here](https://github.com/balupton/history.js/pulls)
 
 
