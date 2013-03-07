@@ -5,17 +5,17 @@ This page (like the rest of the wiki too) is community maintained, so feel free 
 
 A quick listing of known issue with History.js, with links to the forks that fix them.
 
-- [A full issue listing can be found here](https://github.com/balupton/history.js/issues)
+- [A full issue listing can be found here](https://github.com/browserstate/history.js/issues)
 
 
 ## Forks
 
 This is a listing of all the different "editions" of History.js (aka forks). For instance, if someone has added a new feature, or fixed a bug, they can fork History.js and maintain their own copy. For listings, be sure to list what makes your fork different.
 
-- [Dogo 1.7 Adapter](https://github.com/balupton/history.js/pull/172) by @lakinwecker
-- [Safari 4.0.x fixes](https://github.com/balupton/history.js/pull/150) by [drd](https://github.com/drd)
+- [Dogo 1.7 Adapter](https://github.com/browserstate/history.js/pull/172) by @lakinwecker
+- [Safari 4.0.x fixes](https://github.com/browserstate/history.js/pull/150) by [drd](https://github.com/drd)
 - [Active supported and developed History.js fork](https://github.com/andreasbernhard/history.js)
-- [A full fork listing can be found here](https://github.com/balupton/history.js/pulls)
+- [A full fork listing can be found here](https://github.com/browserstate/history.js/pulls)
 
 
 ## Jobs

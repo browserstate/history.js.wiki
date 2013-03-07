@@ -74,7 +74,7 @@ Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulati
 
 [View the code snippet](https://gist.github.com/854622)
 
-Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though a optimist could come along and create a project called [History.js](https://github.com/balupton/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
+Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though a optimist could come along and create a project called [History.js](https://github.com/browserstate/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
 
 
 ### Supporting HTML4 Browsers - The Ultimate Decision
@@ -116,8 +116,8 @@ Sharing is by far the most valuable exercise you can do! Here are some pre-made 
 
 ### Futher Reading
 
-- [The History.js Readme: Your guide to History.js](https://github.com/balupton/history.js)
-- [The state of the HTML5 History API and why it isn't good enough](https://github.com/balupton/history.js/wiki/The-State-of-the-HTML5-History-API)
+- [The History.js Readme: Your guide to History.js](https://github.com/browserstate/history.js)
+- [The state of the HTML5 History API and why it isn't good enough](https://github.com/browserstate/history.js/wiki/The-State-of-the-HTML5-History-API)
 
 ### Licensing
 

@@ -265,7 +265,7 @@ Given those problems, what are the solutions? There are two:
 1. Give up on the HTML5 History API and cry.
 2. Code a series of hacks and workarounds to try and provide a coherant interface for the HTML5 History API
 
-Luckily, fortunately, blissfully, someone figured the HTML5 History API was too darn important to give up on and decided to pursue option 2. The result is [Benjamin Lupton's](http://balupton.com) [History.js](https://github.com/balupton/history.js) - so thankyou Benjamin!
+Luckily, fortunately, blissfully, someone figured the HTML5 History API was too darn important to give up on and decided to pursue option 2. The result is [Benjamin Lupton's](http://balupton.com) [History.js](https://github.com/browserstate/history.js) - so thankyou Benjamin!
 
 [Click here to see the earlier ajax usage code snippet updated for History.js](https://gist.github.com/854622)
 
@@ -297,8 +297,8 @@ Sharing is by far the most valuable exercise you can do! Here are some pre-made 
 
 ### Further Reading
 
-- [The History.js Readme: Your guide to History.js](https://github.com/balupton/history.js)
-- [Intelligent State Handling: The evolution from hashes, to hashbangs to the HTML5 History API](https://github.com/balupton/history.js/wiki/Intelligent-State-Handling)
+- [The History.js Readme: Your guide to History.js](https://github.com/browserstate/history.js)
+- [Intelligent State Handling: The evolution from hashes, to hashbangs to the HTML5 History API](https://github.com/browserstate/history.js/wiki/Intelligent-State-Handling)
 
 ### Licensing
 
