@@ -13,3 +13,6 @@ Every single web browser implements the HTML5 History API differently. Learn why
 ### [[Developers Guide]]
 
 Contribute to History.js
+
+## Common Issues and Solutions
+* [[Joomla e-mail cloak breaks page load in Chrome]]
