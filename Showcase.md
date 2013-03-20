@@ -7,6 +7,7 @@ _Sorted alphabetically._
 - [Benjamin Lupton](http://balupton.com) ([source](https://github.com/balupton/balupton.docpad)) - Creator of History.js
 - [Bi-Arch (architects)](http://bi-arch.ch/) - Using History.js to remove the separation of navigation and content areas.
 - [Blueline](http://blueline.rsw.me.uk/) - ([source](https://github.com/bobwallis/Blueline)) - Using History.js with autocomplete search
+- [Bonjour Tristesse](http://www.bonjourtristesse.net/) - A blogger.com powered site using this gist for navigation. (Foreign Films)
 - [Cameron Spear](http://cameronspear.com/) - Modified for sweet slide transition (check out blog's previous and next buttons, especially!)
 - [Codecollision](http://www.codecollision.com/) - Serves server template or JSON by appending /json/ to URL. A Django template renders the server response, Underscore template for JSON response. 
 - [Codegram](http://codegram.com/work) - Neat usage of CSS3 animations with state changes on their Clients & Work Page
