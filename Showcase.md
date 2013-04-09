@@ -23,6 +23,7 @@ _Sorted alphabetically._
 - [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
 - [Joe Konell](http://www.webmastersitesi.com/)
 - [Joshfire Framework](http://framework.joshfire.com/) - ([source](https://github.com/joshfire/joshfire-framework))
+- [kostbevakningen.se](http://kostbevakningen.se) - Swedish only tool to calculate nutrition from free form text. Uses History.js to keep location bookmarkable/copyable after ajax calls.
 - [Lamborghini](http://www.lamborghini.com/en/company/profile/) - Uses History.js for the back/forward navigation only (no hijaxing)
 - [Mapalong](http://mapalong.com/)
 - [Meeho](http://www.meeho.net/) - History.js implemented in their upcoming new version
