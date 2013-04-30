@@ -21,6 +21,7 @@ _Sorted alphabetically._
 - [Dominie Press ](http://www.dominie.com.sg/) - A full-Ajax driven site utilizing [Kilogaiajax](http://github.com/glidias/Kilogaiajax) framework. SWFAddress was used entirely as a HTML4 fallback rather than History.js's implementation.
 - [Helene France](http://helenefrance.com/) - Uses the [this gist](https://gist.github.com/854622) to hijack calls. Fancy animation between sections. (fashion site)
 - [History.js It!](https://chrome.google.com/webstore/detail/oikegcanmmpmcmbkdopcfdlbiepmcebg) ([source](https://github.com/balupton/historyjsit.crx)) - A google chrome extension which History.js'ifies any website
+- [Jobstriker] (http://www.jobstriker.com) - Gist, liberated ;) Resume posting portal, universal job related knowledge repository
 - [Joe Konell](http://www.webmastersitesi.com/)
 - [Joshfire Framework](http://framework.joshfire.com/) - ([source](https://github.com/joshfire/joshfire-framework))
 - [kostbevakningen.se](http://kostbevakningen.se) - Swedish only tool to calculate nutrition from free form text. Uses History.js to keep location bookmarkable/copyable after ajax calls.
