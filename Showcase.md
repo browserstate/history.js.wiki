@@ -53,3 +53,4 @@ _Sorted alphabetically._
 - Wesabe - ([source](https://github.com/wesabe/pfc))
 - [Yacht24](http://www.yacht24.co)
 - [Retelly.com](http://retelly.com) - A video magazine 
+- [pricegenie.in](http://pricegenie.in) - A price comparison site
