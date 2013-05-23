@@ -15,6 +15,7 @@ _Sorted alphabetically._
 - [CollabFinder](http://collabfinder.com) - Ajax search feature powered by History.js
 - [contentino.eu](http://contentino.eu/products/search/) - Asynchronous product search (pre-Alpha) with history powered by History.js
 - [Crafted Pixelz](http://craftedpixelz.co.uk/) 
+- [depage.net](http://depage.net) - Design and Web-Development bureau in Germany
 - [Digimedia ENVISION - Web Design & Development in Finland](http://envision.fi)
 - [Digital Networks del Perú S.A.C](http://www.diginetperu.com) - IT Services Company powered by History.js
 - [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
