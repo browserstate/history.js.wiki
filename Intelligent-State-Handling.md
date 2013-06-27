@@ -72,7 +72,7 @@ So right now we have a crawlable ajax solution which is also incredibly optimise
 
 Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulating_the_browser_history) came out which is literally our saviour - it solves the issues coupled with hashes once and for all. The HTML5 History API allows users to modify the URL directly, attach data and titles to it, all without changing the page! Yay! So let's look at what our updated code example will look like:
 
-[View the code snippet](https://gist.github.com/854622)
+[View the code snippet](https://github.com/browserstate/ajaxify)
 
 Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though a optimist could come along and create a project called [History.js](https://github.com/browserstate/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
 
