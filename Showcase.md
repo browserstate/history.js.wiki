@@ -36,7 +36,7 @@ _Sorted alphabetically._
 - [pricegenie.in](http://pricegenie.in) - A price comparison site
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [Retelly.com](http://retelly.com) - A video magazine 
-- [rentingforce](https://yachts.rentingforce.com)
+- [rentingforce](https://yachts.rentingforce.com) - A renting platform for Cars, Yachts, Aircrafts...
 - [Site ekle](http://www.bedava100.net/) - Uses History.js for the back/forward navigation
 - [SoSimpull Music](http://www.sosimpull.com/) ([source](http://www.sosimpull.com)) - Using History.js to handle on the fly content loading so that the music player can continue to play.
 - [Spiffy UI](http://www.spiffyui.org/) ([source](http://code.google.com/p/spiffyui/)) - Using History.js in their GWT Made Easy framework
