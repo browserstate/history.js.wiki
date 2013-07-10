@@ -33,7 +33,10 @@ _Sorted alphabetically._
 - [Melissa George](http://melissageorge.co.uk/) - Ajaxification by History.js
 - [Metalab's Flow Homepage](http://www.getflow.com/) - Uses History.js to ajaxify their Flow application's homepage
 - [Nestseekers Facebook app](http://facebook.com/nestseekers) - A mini version of the main site embedded inside a Facebook Page iframe.
+- [pricegenie.in](http://pricegenie.in) - A price comparison site
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
+- [Retelly.com](http://retelly.com) - A video magazine 
+- [rentingforce](https://yachts.rentingforce.com)
 - [Site ekle](http://www.bedava100.net/) - Uses History.js for the back/forward navigation
 - [SoSimpull Music](http://www.sosimpull.com/) ([source](http://www.sosimpull.com)) - Using History.js to handle on the fly content loading so that the music player can continue to play.
 - [Spiffy UI](http://www.spiffyui.org/) ([source](http://code.google.com/p/spiffyui/)) - Using History.js in their GWT Made Easy framework
@@ -52,6 +55,3 @@ _Sorted alphabetically._
 - SkyPHP - ([source](https://github.com/SkyPHP/skyphp))
 - Web5 - ([source](https://github.com/Hayman/web5))
 - Wesabe - ([source](https://github.com/wesabe/pfc))
-- [Yacht24](http://www.yacht24.co)
-- [Retelly.com](http://retelly.com) - A video magazine 
-- [pricegenie.in](http://pricegenie.in) - A price comparison site
