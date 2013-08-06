@@ -23,6 +23,7 @@ The HTML5 History API adoption rate has been very quick by browser vendors. It i
 
 - Firefox 4+
 - Google Chrome
+- Internet Explorer 10+
 - Safari 5+
 - iOS 4
 
@@ -51,7 +52,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>5.0</td><!--Safari-->
 		<td>4.3</td><!--iOS-->
 		<td>11.5</td><!--Opera-->
-		<td>None</td><!--IE-->
+		<td>10</td><!--IE-->
 		<td>1.7</td><!--History.js-->
 	</tr>
 	<tr>
@@ -61,7 +62,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>5+</td><!--Safari-->
 		<td>4.2+</td><!--iOS-->
 		<td>11.5+</td><!--Opera-->
-		<td>None</td><!--IE-->
+		<td>10+</td><!--IE-->
 		<td><code>onstatechange</code></td><!--History.js-->
 	</tr>
 	<tr>
@@ -71,7 +72,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>5+</td><!--Safari-->
 		<td>4.0+</td><!--iOS-->
 		<td>8+</td><!--Opera-->
-		<td>None</td><!--IE-->
+		<td>8+</td><!--IE-->
 		<td><code>onanchorchange</code></td><!--History.js-->
 	</tr>
 	<tr>
@@ -81,7 +82,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>No</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>No</td><!--IE-->
 		<td>No</td><!--History.js-->
 	</tr>
 	<tr>
@@ -91,7 +92,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>No</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>No</td><!--IE-->
 		<td>No</td><!--History.js-->
 	</tr>
 	<tr>
@@ -101,7 +102,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>No</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>No</td><!--IE-->
 		<td>No</td><!--History.js-->
 	</tr>
 	<tr>
@@ -121,7 +122,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>Yes</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>Yes</td><!--IE-->
 		<td>Only on anchor changes</td><!--History.js-->
 	</tr>
 	<tr>
@@ -151,7 +152,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>5.1+</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>Yes</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>Yes</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
 	<tr>
@@ -171,7 +172,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>Yes</td><!--Safari-->
 		<td>Yes</td><!--iOS-->
 		<td>Yes</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>Yes</td><!--IE-->
 		<td>Yes</td><!--History.js-->
 	</tr>
 	<tr>
@@ -211,7 +212,7 @@ _Note: Each Yes/No should also be accompanied with the version which this happen
 		<td>No</td><!--Safari-->
 		<td>No</td><!--iOS-->
 		<td>No</td><!--Opera-->
-		<td>?</td><!--IE-->
+		<td>No</td><!--IE-->
 		<td>Optional</td><!--History.js-->
 	</tr>
 </table>
