@@ -43,6 +43,7 @@ _Sorted alphabetically._
 - [Stealth Web Designs](http://stealthwd.ca/) - History.js implemented in their CMS, including their own site.
 - [svt.se](http://svt.se/ug/) - Awesome usage of replaceState for articles and pushState for pages, neat CSS3 animations
 - [Tar Heel Reader](http://tarheelreader.org) - Uses History.js site-wide.
+- [TjWallas Labs](http://tjwallas.weebly.com) - Using a [custom fork](https://github.com/TjWallas/ajaxify) of jQuery.ajaxify()
 - [Temacotta](http://temacotta.com)
 - [Trusted Audiobooks](http://trustedaudiobooks.com/) - Uses History.js for the back/forward page navigation to ensure the jPlayer audio previews play uninterrupted. History.js proven as an excellent alternative to messy IFRAME solutions for persistent audio playback.
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
