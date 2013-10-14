@@ -107,14 +107,14 @@ Any comments, concerns, feedback, want to get in touch? Here are my details.
 
 Sharing is by far the most valuable exercise you can do! Here are some pre-made tweets for you:
 
-- The hashbang, hashes and pushState all have issues; learn your options: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
-- Rich Internet Applications; Hello HTML5 History API, Goodbye Hashbang: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
-- Nice summary of state handling via the URL in modern web apps: [[http://j.mp/etU7q6]] (via [@balupton](http://twitter.com/balupton))
+- The hashbang, hashes and pushState all have issues; learn your options: [[https://github.com/browserstate/history.js/wiki/Intelligent-State-Handling]] (via [@balupton](http://twitter.com/balupton))
+- Rich Internet Applications; Hello HTML5 History API, Goodbye Hashbang: [[https://github.com/browserstate/history.js/wiki/Intelligent-State-Handling]] (via [@balupton](http://twitter.com/balupton))
+- Nice summary of state handling via the URL in modern web apps: [[https://github.com/browserstate/history.js/wiki/Intelligent-State-Handling]] (via [@balupton](http://twitter.com/balupton))
 
 - The current state of the HTML5 History API across the different browsers, and why we need History.js - http://bit.ly/nUcW3L
 - The state of the HTML5 History API and why it isn't good enough - http://bit.ly/nUcW3L
 
-### Futher Reading
+### Further Reading
 
 - [The History.js Readme: Your guide to History.js](https://github.com/browserstate/history.js)
 - [The state of the HTML5 History API and why it isn't good enough](https://github.com/browserstate/history.js/wiki/The-State-of-the-HTML5-History-API)
