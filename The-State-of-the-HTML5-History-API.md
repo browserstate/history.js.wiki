@@ -1,5 +1,3 @@
-# The State of the HTML5 History API
-
 ## Introduction
 
 The HTML5 History API is hugely important as it finally allows us to create stateful web sites.
@@ -293,8 +291,8 @@ Here are the author's details if you'd like to get in touch - he LOVES feedback!
 
 Sharing is by far the most valuable exercise you can do! Here are some pre-made tweets for you:
 
-- The current state of the HTML5 History API across the different browsers, and why we need History.js - http://bit.ly/nUcW3L
-- The state of the HTML5 History API and why it isn't good enough - http://bit.ly/nUcW3L
+- The current state of the HTML5 History API across the different browsers, and why we need History.js - https://github.com/browserstate/history.js/wiki/The-State-of-the-HTML5-History-API
+- The state of the HTML5 History API and why it isn't good enough - https://github.com/browserstate/history.js/wiki/The-State-of-the-HTML5-History-API
 
 ### Further Reading
 
