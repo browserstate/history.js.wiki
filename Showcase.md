@@ -32,6 +32,7 @@ _Sorted alphabetically._
 - [Joshfire Framework](http://framework.joshfire.com/) - ([source](https://github.com/joshfire/joshfire-framework))
 - [kostbevakningen.se](http://kostbevakningen.se) - Swedish only tool to calculate nutrition from free form text. Uses History.js to keep location bookmarkable/copyable after ajax calls.
 - [Lamborghini](http://www.lamborghini.com/en/company/profile/) - Uses History.js for the back/forward navigation only (no hijaxing)
+- [LookUP.cl](http://www.lookup.cl/tmovil/planes/lista/) - Uses History.js then Ajax call to filter content.
 - [Mapalong](http://mapalong.com/)
 - [Meeho](http://www.meeho.net/) - History.js implemented in their upcoming new version
 - [Melissa George](http://melissageorge.co.uk/) - Ajaxification by History.js
