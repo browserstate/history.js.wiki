@@ -23,6 +23,7 @@ _Sorted alphabetically._
 - [Digital Networks del Perú S.A.C](http://www.diginetperu.com) - IT Services Company powered by History.js
 - [Do You Want A Cup Of Tee? ](http://doyouwantacupoftee.com/)
 - [Dominie Press ](http://www.dominie.com.sg/) - A full-Ajax driven site utilizing [Kilogaiajax](http://github.com/glidias/Kilogaiajax) framework. SWFAddress was used entirely as a HTML4 fallback rather than History.js's implementation.
+- [Enter the Studio] (http://enterthestudio.com/) - Uses history.js for site navigation.
 - [Experience Nepal] (http://naya.com.np) - Uses history.js for navigation around the website.
 - [Grafik.co.nz] (http://grafik.co.nz) - Uses history.js for page transitions
 - [Helene France](http://helenefrance.com/) - Uses the [this gist](https://gist.github.com/854622) to hijack calls. Fancy animation between sections. (fashion site)
