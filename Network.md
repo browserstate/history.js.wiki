@@ -29,7 +29,7 @@ Does your company use History.js a lot, do you need someone? Post your job listi
 
 Have you implemented History.js before? The request for talented people is overwhelming, list your details here and no doubt someone will get in contact.
 
-- [Benjamin Lupton](http://balupton.com) via [Bevry](http://bevry.me/support) - author of History.js, use for corporate support, training and consulting
+- ...
 
 
 ## Support Forum
