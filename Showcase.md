@@ -52,6 +52,7 @@ _Sorted alphabetically._
 - [Tar Heel Reader](http://tarheelreader.org) - Uses History.js site-wide.
 - [TjWallas Labs](http://tjwallas.weebly.com) - Using a [custom fork](https://github.com/TjWallas/ajaxify) of jQuery.ajaxify()
 - [Temacotta](http://temacotta.com)
+- [Tobias Meixner](http://www.tobias-meixner.com/blog/) - Tobias Meixner is using History.js for his Dropplets-based blog.
 - [Trusted Audiobooks](http://trustedaudiobooks.com/) - Uses History.js for the back/forward page navigation to ensure the jPlayer audio previews play uninterrupted. History.js proven as an excellent alternative to messy IFRAME solutions for persistent audio playback.
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
 - [Ustream](http://www.ustream.tv/)
