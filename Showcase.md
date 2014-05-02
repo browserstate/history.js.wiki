@@ -31,6 +31,7 @@ _Sorted alphabetically._
 - [Jacob Friesen](http://jacobfriesen.com) - For forward/back button press handling in a one page application
 - [Jobstriker] (http://www.jobstriker.com) - Gist, liberated ;) Resume posting portal, universal job related knowledge repository
 - [Joe Konell](http://www.webmastersitesi.com/)
+- [Jonath Lee](http://www.jonathlee.com/) - Web Designer from Malaysia portfolio website using history.js and customized Ajaxify.js 
 - [Joshfire Framework](http://framework.joshfire.com/) - ([source](https://github.com/joshfire/joshfire-framework))
 - [kostbevakningen.se](http://kostbevakningen.se) - Swedish only tool to calculate nutrition from free form text. Uses History.js to keep location bookmarkable/copyable after ajax calls.
 - [Lamborghini](http://www.lamborghini.com/en/company/profile/) - Uses History.js for the back/forward navigation only (no hijaxing)
