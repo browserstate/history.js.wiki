@@ -42,6 +42,7 @@ _Sorted alphabetically._
 - [Metalab's Flow Homepage](http://www.getflow.com/) - Uses History.js to ajaxify their Flow application's homepage
 - [Nestseekers Facebook app](http://facebook.com/nestseekers) - A mini version of the main site embedded inside a Facebook Page iframe.
 - [pricegenie.in](http://pricegenie.in) - A price comparison site
+- [Radio Record](http://www.radiorecord.ru) - Russian dance radio station used History.js + Ajaxify
 - [Rafal Kuczynski](http://www.rafalkuczynski.com/webdesign/)
 - [Retelly.com](http://retelly.com) - A video magazine 
 - [rentingforce](https://yachts.rentingforce.com) - A renting platform for Cars, Yachts, Aircrafts...
