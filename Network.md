@@ -22,7 +22,7 @@ This is a listing of all the different "editions" of History.js (aka forks). For
 
 Does your company use History.js a lot, do you need someone? Post your job listing here.
 
-- [Developer](http://centerforopenscience.org/jobs/), [Center for Open Science](http://cos.io) (Charlottesville, VA)
+- [Developer](http://centerforopenscience.org/jobs/), [Center for Open Science](http://cos.io) (Charlottesville, VA) --- free and open source software aiming to make science better
 
 
 ## Consultants
