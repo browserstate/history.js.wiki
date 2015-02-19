@@ -37,6 +37,7 @@ _Sorted alphabetically._
 - [Lamborghini](http://www.lamborghini.com/en/company/profile/) - Uses History.js for the back/forward navigation only (no hijaxing)
 - [LookUP.cl](http://www.lookup.cl/tmovil/planes/lista/) - Uses History.js then Ajax call to filter content.
 - [Mapalong](http://mapalong.com/)
+- [Maurits Corstjens](http://www.mcorstjens.nl/) - Uses History.js for viewing individual portfolio items
 - [Meeho](http://www.meeho.net/) - History.js implemented in their upcoming new version
 - [Melissa George](http://melissageorge.co.uk/) - Ajaxification by History.js
 - [Metalab's Flow Homepage](http://www.getflow.com/) - Uses History.js to ajaxify their Flow application's homepage
