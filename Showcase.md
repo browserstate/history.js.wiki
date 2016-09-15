@@ -60,6 +60,7 @@ _Sorted alphabetically._
 - [Trusted Audiobooks](http://trustedaudiobooks.com/) - Uses History.js for the back/forward page navigation to ensure the jPlayer audio previews play uninterrupted. History.js proven as an excellent alternative to messy IFRAME solutions for persistent audio playback.
 - [unusuals.net](http://www.unusuals.net) - Replacing some good ol' links with History.js, trying to take over the whole site.  Work in progress.
 - [Ustream](http://www.ustream.tv/)
+- [Villa Schweppes](http://www.villaschweppes.com/) - Online magazine about nightlife, clubbing, events, cocktails, recently awarded (Grand prix Stratégies de la communication éditoriale 2016)
 - [Vans RebelJam](http://rebeljam.com/)
 - [xctravels.com](http://xctravels.com) - Volvo cross country travels
 - [YulePlay](http://yuleplay.com) - Continuously browse website while listening to Christmas music
