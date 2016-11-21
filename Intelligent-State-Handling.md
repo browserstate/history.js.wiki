@@ -74,7 +74,7 @@ Recently the [HTML5 History API](https://developer.mozilla.org/en/DOM/Manipulati
 
 [View the code snippet](https://github.com/browserstate/ajaxify)
 
-Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though a optimist could come along and create a project called [History.js](https://github.com/browserstate/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
+Though so far all the HTML5 Browsers handle the HTML5 History API a little bit differently; a pessimist could view this as a blocker and a call for defeat, though an optimist could come along and create a project called [History.js](https://github.com/browserstate/history.js) which provides a cross-compatible experience between HTML5 and optionally HTML4 browsers fixing all the bugs and issues in the browsers. In fact, the code above already works perfectly with History.js - so bye bye learning curve you're all set to go already.
 
 
 ### Supporting HTML4 Browsers - The Ultimate Decision
