@@ -3,7 +3,6 @@ It’s interesting to see how others are using History.js in their websites and 
 _Sorted alphabetically._
 
 - [Alive WordPress Theme](http://www.spaceheadconcepts.com/blog/premium-wordpress-themes/alive-premium-wordpress-theme/) - A premium creative WordPress theme using History.js for complete ajax navigation.
-- [Andrew Rubanov personal website](http://andreyrubanov.ru/) - Russian showman's homesite.
 - [Basecamp](https://basecamp.com/) - Basecamp is the world’s most popular web app for storing, coordinating, and managing your company’s projects, tasks, discussions, and decisions.
 - [Beatport](http://www.beatport.com/) - Using History.js to support uninterrupted audio playback across page loads.
 - [Benjamin Lupton](http://balupton.com) ([source](https://github.com/balupton/balupton.docpad)) - Creator of History.js
