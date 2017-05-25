@@ -10,6 +10,7 @@ _Sorted alphabetically._
 - [Blueline](http://blueline.rsw.me.uk/) - ([source](https://github.com/bobwallis/Blueline)) - Using History.js with autocomplete search
 - [Bonjour Tristesse](http://www.bonjourtristesse.net/) - A blogger.com powered site using this gist for navigation. (Foreign Films)
 - [Breeze](http://breeze.pm/) - Breeze is an agile project management tool that uses Kanban as its main workflow.
+- [BrowserStack](https://www.browserstack.com/automate) - Dashboard completely ajaxified with history.js
 - [Cameron Spear](http://cameronspear.com/) - Modified for sweet slide transition (check out blog's previous and next buttons, especially!)
 - [CFYE Magazine](http://cfye.com/) - Wordpress blog completely ajaxified with history.js
 - [Codecollision](http://www.codecollision.com/) - Serves server template or JSON by appending /json/ to URL. A Django template renders the server response, Underscore template for JSON response. 
